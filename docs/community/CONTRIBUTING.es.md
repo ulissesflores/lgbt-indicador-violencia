@@ -44,6 +44,7 @@ infraestructura (`run_all.py`, `make_provenance.py`, `scripts/`). Antes de abrir
   (configuración en `pyproject.toml`);
 - `python3 -m pytest -q` pasa (las pruebas leen solo los datos derivados distribuidos). `run_all.py` se detiene en la
   verificación de integridad tras cualquier edición, por diseño: el autor rehace el sello una vez por versión;
+- una funcionalidad nueva (un script, una verificación, un análisis) llega con una prueba en `tests/`, añadida en el mismo pull request;
 - el código, los comentarios y las columnas de datos mantienen el portugués del estudio
   ([ADR 0006](../adr/0006-code-and-data-in-portuguese-documentation-in-english.md)).
 

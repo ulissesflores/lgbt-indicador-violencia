@@ -1,7 +1,11 @@
 {
- "chain_hash": "729f771835f79a42ef0650ff0a8fcc78248f06d5ecd74972a89bf24f47cba3d6",
- "n_arquivos": 786,
+ "chain_hash": "8b742a24ed41cfa46480deee14688ceb38e035031498f2bb97d702c4df1d31e6",
+ "n_arquivos": 788,
  "arquivos": [
+  {
+   "arquivo": ".bestpractices.json",
+   "sha256": "051c9f29ec68faf9add9b64c01c0554b98ccd04171592b54563a675da6e34e2e"
+  },
   {
    "arquivo": ".github/ISSUE_TEMPLATE/bug_report.yml",
    "sha256": "897c823c856ada854543b0e2f5141fe5bcb2bce5e76e66ab482e691df102b049"
@@ -16,7 +20,7 @@
   },
   {
    "arquivo": ".github/PULL_REQUEST_TEMPLATE.md",
-   "sha256": "93ed5fc87e56f8d943164da055885b977bd64f381b8066dde9d86ac65d1cb702"
+   "sha256": "58d44861e42e08414d420027bb0b5b5672f2ffcf4f855aa4d01728f8f141f2f9"
   },
   {
    "arquivo": ".github/dependabot.yml",
@@ -56,7 +60,7 @@
   },
   {
    "arquivo": "CONTRIBUTING.md",
-   "sha256": "3ee8718570bcdc14329020cda05d441853eb8d103f0e23b963375931a0dc95e4"
+   "sha256": "af8d82e117eaca7e25735cac8f2ebb5a3dea188657611c71e54cbdab4f9ba947"
   },
   {
    "arquivo": "LICENSE",
@@ -92,23 +96,23 @@
   },
   {
    "arquivo": "README.es.md",
-   "sha256": "c6f094c6ca9485f93cfc41aefbabbf2fa771c168750d040aa545a4202244d72a"
+   "sha256": "6dd04c4b3fdbe9a732accc54a6a65b14c05751bfa317902165941e1bd758df18"
   },
   {
    "arquivo": "README.he.md",
-   "sha256": "e7069b573ffa626e7636763999d32c56436edf794d42905aed78a0acdf187fdf"
+   "sha256": "826f10700d4d831978311a07145e11fe0c1e7daf3072d4d327a0c3c9333b820b"
   },
   {
    "arquivo": "README.it.md",
-   "sha256": "577b9dbf5254eeac6d7aa2eb4fa03ed181cea285f21f3325c1c67fa5f3b2b082"
+   "sha256": "1dc151846c77eb72a4208d7f4f15cf3c49630e0e0eb9dc0e9448be42b7a95d64"
   },
   {
    "arquivo": "README.md",
-   "sha256": "9bafbbdcfc4947399d596f5e0b026909b345a2654b27ddcb575b51a58758e128"
+   "sha256": "2bc84a9fa274e7ee40d2b255a67559742ea3d18a44a6f9499b67e254dd0360a7"
   },
   {
    "arquivo": "README.pt-BR.md",
-   "sha256": "6602b5cd16b45bd4a27797d83ca5ab737a260244a28d08d55c9533e174a72489"
+   "sha256": "96e4cc384fcd699a9909ce2638185c3d0f2c1d95f2b1e6a31e3056af1dfb623f"
   },
   {
    "arquivo": "REPRODUCIBILITY.md",
@@ -2311,8 +2315,12 @@
    "sha256": "709ae47b0d2cdc3e286d4f07241b2e08062d09e3215fad94d189596377ada895"
   },
   {
+   "arquivo": "docs/adr/0011-best-practices-answers-in-a-file-inside-the-seal.md",
+   "sha256": "10c13dee6f04616b5ea008df4dc0e2b1d4983c70663994f16091f25e2ca3670d"
+  },
+  {
    "arquivo": "docs/adr/README.md",
-   "sha256": "90cb6824e7a8b097949d4d4050e821e923373374662f58f1758f11f22a7961e3"
+   "sha256": "befca8283bb3a07042918f5d03424cfc3ea88f18e788fff84d9031f44da19e11"
   },
   {
    "arquivo": "docs/code-reference.md",
@@ -2336,19 +2344,19 @@
   },
   {
    "arquivo": "docs/community/CONTRIBUTING.es.md",
-   "sha256": "28c045e33c1eec6b7597f5454618e3fb61f1d80b81786c8d1a88ac42dd55e73a"
+   "sha256": "f8e435802271283acf38c4299360e462bd377f4fc9cb932c54f91a8f5fdbd5e5"
   },
   {
    "arquivo": "docs/community/CONTRIBUTING.he.md",
-   "sha256": "7b6f65d8b80ded41ef92a850a9968ec193a18781ecf532656f63522dfcf63703"
+   "sha256": "44aa34773d13ec1b51f927608e65dd48c241e92adff8d6e49c1bcca083f7b6ef"
   },
   {
    "arquivo": "docs/community/CONTRIBUTING.it.md",
-   "sha256": "ddd1c844f970f8d73f44c9bd596575139b7ebe8da315e0f45fadeab288446dc1"
+   "sha256": "a53f0c8e9e3dad7397deaa2c650ccd64af37cecd1aa36fb08b05a11ed45ef88a"
   },
   {
    "arquivo": "docs/community/CONTRIBUTING.pt-BR.md",
-   "sha256": "2b0c93624a7738879e9acfab2af596d0e4a24f6c151305ff0008e53aecf6e73e"
+   "sha256": "2b549d917a5bb9146491fc67ba405dd54a8ea71aed0789f77a8d3a890ae65053"
   },
   {
    "arquivo": "docs/corrections-files.tsv",
@@ -2924,7 +2932,7 @@
   },
   {
    "arquivo": "manifest/SHA256SUMS.txt",
-   "sha256": "c355ba3f68d875e8eed75cdae8c57a4258bff8487739bb3be2e1bcf75f8eaa96"
+   "sha256": "9282356b2422dbbe3d1b56dc84374acef1ae5be6c3290f641109fa06f5621129"
   },
   {
    "arquivo": "paper_numbers.json",

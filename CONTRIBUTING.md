@@ -39,6 +39,7 @@ Welcome for documentation, translations of the READMEs by native speakers, and t
   (configuration in `pyproject.toml`);
 - `python3 -m pytest -q` passes (the tests read only the distributed derived data). `run_all.py` stops at the
   integrity check after any edit, by design: the seal is rebuilt once per version by the author;
+- new functionality (a script, a check, an analysis) comes with a test in `tests/`, added in the same pull request;
 - code, comments and data columns keep the study's Portuguese
   ([ADR 0006](docs/adr/0006-code-and-data-in-portuguese-documentation-in-english.md)).
 

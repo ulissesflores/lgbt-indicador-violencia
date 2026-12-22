@@ -40,6 +40,7 @@ python3 -I run_all.py                    # also recomputes the derived results (
 - `ruff check` ו-`ruff format --check` עוברים, ו-`interrogate` נשאר על 100% בקוד התשתית
   (ההגדרות ב-`pyproject.toml`);
 - `python3 -m pytest -q` עובר (הבדיקות קוראות רק את הנתונים הנגזרים המופצים). `run_all.py` נעצר בבדיקת השלמות לאחר כל עריכה, בכוונה: החותם נבנה מחדש פעם אחת בכל גרסה בידי המחבר;
+- פונקציונליות חדשה (סקריפט, בדיקת אימות, ניתוח) מגיעה עם בדיקה ב-`tests/`, שנוספה באותו pull request;
 - הקוד, ההערות ועמודות הנתונים נשארים בפורטוגזית של המחקר
   ([ADR 0006](../adr/0006-code-and-data-in-portuguese-documentation-in-english.md)).
 
