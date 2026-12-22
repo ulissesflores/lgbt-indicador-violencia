@@ -1,5 +1,5 @@
 {
- "chain_hash": "a1d130c2ad67731dc82740538c3112216e3f26e9fada681db4ed9f262407a5cb",
+ "chain_hash": "729f771835f79a42ef0650ff0a8fcc78248f06d5ecd74972a89bf24f47cba3d6",
  "n_arquivos": 786,
  "arquivos": [
   {
@@ -52,7 +52,7 @@
   },
   {
    "arquivo": "CODE_OF_CONDUCT.md",
-   "sha256": "8f45138026f84186e8d7085bc7fa6eea0b700bd8d3b82f9fb7c780a59f469923"
+   "sha256": "5c2cdb369638e9bbc29f8a3faa4a07042da3a3ea4f2d74149fc2d03ccd5594b7"
   },
   {
    "arquivo": "CONTRIBUTING.md",
@@ -2304,7 +2304,7 @@
   },
   {
    "arquivo": "docs/adr/0009-community-health-files-and-a-private-conduct-channel.md",
-   "sha256": "c2466ae5774cf30eb391e86bf355c16290999772a93b15cad13af288633dc55f"
+   "sha256": "deb3093305be3fdc7e6fddab03759d8a2214967aab08cb25a75923c4ec04c71c"
   },
   {
    "arquivo": "docs/adr/0010-open-static-analysis-alerts-and-informational-lint.md",
@@ -2320,19 +2320,19 @@
   },
   {
    "arquivo": "docs/community/CODE_OF_CONDUCT.es.md",
-   "sha256": "219a6cd3558966593314af202df06845e9688bccaa70edade27e5fb0280eaccc"
+   "sha256": "61b914cf8e92b6c2df881256f4abb85b876881030362a8140f6899fd609d2474"
   },
   {
    "arquivo": "docs/community/CODE_OF_CONDUCT.he.md",
-   "sha256": "f36467e431ded02ace33662386b0bd75b10efc3d97f5c61d674d6b7a3939ccbd"
+   "sha256": "e1995994430798a3e7bf0b2ee5ee060c3eed7fbb761f67a7c09bfafe5546aa60"
   },
   {
    "arquivo": "docs/community/CODE_OF_CONDUCT.it.md",
-   "sha256": "c933aa5d40df96f9e4e9eec089642757b8cf18445ba7c0bc3d5f6c93eb954e1a"
+   "sha256": "15781289dfd1bfacf57897fc7668949ff7cf3d6ddaf47c8a0e63089223299604"
   },
   {
    "arquivo": "docs/community/CODE_OF_CONDUCT.pt-BR.md",
-   "sha256": "d7f0eb0fa565a12251ef97acf1e09eaa1d3b1b3ec5d702494b1aabc9191e1495"
+   "sha256": "14a8e78a7dbbb6c3ec2a17e8e3e1c2a1d8c271ad795e50449d5b341619b38ffe"
   },
   {
    "arquivo": "docs/community/CONTRIBUTING.es.md",
@@ -2924,7 +2924,7 @@
   },
   {
    "arquivo": "manifest/SHA256SUMS.txt",
-   "sha256": "608370da494eb2374c20ec735f34e51ecacfd36b6ad9c8ee499a443e28ac5f0b"
+   "sha256": "c355ba3f68d875e8eed75cdae8c57a4258bff8487739bb3be2e1bcf75f8eaa96"
   },
   {
    "arquivo": "paper_numbers.json",
