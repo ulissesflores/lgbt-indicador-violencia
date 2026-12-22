@@ -1,10 +1,10 @@
 {
- "chain_hash": "8b742a24ed41cfa46480deee14688ceb38e035031498f2bb97d702c4df1d31e6",
+ "chain_hash": "d8da05c19ab65bf5eaa411ef916ff893b60d05815b1e07179de285c5a71b7eff",
  "n_arquivos": 788,
  "arquivos": [
   {
    "arquivo": ".bestpractices.json",
-   "sha256": "051c9f29ec68faf9add9b64c01c0554b98ccd04171592b54563a675da6e34e2e"
+   "sha256": "9787bb547f180eb4ad36e81391e31067eb4c8c122db9ca6e9fdac8feda3747b4"
   },
   {
    "arquivo": ".github/ISSUE_TEMPLATE/bug_report.yml",
@@ -2932,7 +2932,7 @@
   },
   {
    "arquivo": "manifest/SHA256SUMS.txt",
-   "sha256": "9282356b2422dbbe3d1b56dc84374acef1ae5be6c3290f641109fa06f5621129"
+   "sha256": "92f75c430357c5f5c004211c327e2efdf3c4dc4d957c6683cb3423005572318e"
   },
   {
    "arquivo": "paper_numbers.json",
