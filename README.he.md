@@ -90,11 +90,12 @@
 | חישוב מחדש | Python 3.12+ ו־[`requirements.txt`](requirements.txt); דקות |
 | לא מופץ | שמות של קורבנות, קובצי PDF וטקסטים חדשותיים של צדדים שלישיים, מיקרו־נתונים רשמיים גולמיים (פרטיות או רישיון) |
 
-## איך לבדוק
+## התקנה, הרצה ובדיקה
 
 <div dir="ltr">
 
 ```bash
+python3 -m venv .venv && . .venv/bin/activate   # Python 3.12 or newer
 python3 -m pip install -r requirements.txt
 python3 -I make_provenance.py --verify     # SHA-256 of every distributed file and the chain hash
 python3 -I run_all.py --rapido             # integrity, tests and seal (seconds)

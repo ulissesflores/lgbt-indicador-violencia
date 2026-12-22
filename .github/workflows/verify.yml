@@ -7,7 +7,7 @@
 # requirements, checks the committed provenance seal, runs pytest, replicates the results with
 # run_all.py, checks every article number with verify_paper_numbers.py and runs the publication
 # audits. The lint job runs ruff and interrogate on the infrastructure code. The lint-pesquisa job
-# is informational (continue-on-error) and only lists ruff findings in the research scripts. The
+# is informational (ruff --exit-zero, no continue-on-error) and only lists ruff findings in the research scripts. The
 # reuse job checks licence and copyright coverage against REUSE.toml. The attest job runs only on
 # a push to main after the other jobs pass, and publishes a signed SLSA build-provenance
 # attestation (Sigstore) for the three seal files; check it with
@@ -96,8 +96,9 @@ jobs:
       - run: pipx run interrogate run_all.py make_provenance.py verify_paper_numbers.py scripts/ tests/test_auditar_publicacao.py
   lint-pesquisa:
     runs-on: ubuntu-latest
-    # informativo: scripts de pesquisa; reformatá-los mudaria arquivos cobertos pelo selo sem mudar lógica
-    continue-on-error: true
+    # informativo: scripts de pesquisa; reformatá-los mudaria arquivos cobertos pelo selo sem mudar lógica.
+    # O --exit-zero abaixo já impede que um achado reprove o job, então não há continue-on-error: uma falha da
+    # própria ferramenta (configuração, instalação) aparece vermelha em vez de ser engolida.
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

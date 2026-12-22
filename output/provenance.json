@@ -1,6 +1,6 @@
 {
- "chain_hash": "7befd4a9b6f76d6f160a68b7f7340f564028075db40d3e0fdd5e40d382b1fa7c",
- "n_arquivos": 785,
+ "chain_hash": "920140a3cc4da5a00004d8b82dae6f57e7bb4d3c10d22eba31ca6b0b6ed56f13",
+ "n_arquivos": 786,
  "arquivos": [
   {
    "arquivo": ".github/ISSUE_TEMPLATE/bug_report.yml",
@@ -32,7 +32,7 @@
   },
   {
    "arquivo": ".github/workflows/verify.yml",
-   "sha256": "1db84b135c6eee85d67bfc12cf7f606108dd0557eb00d79056e43f4e10d53389"
+   "sha256": "a6afda4d1f3ca3d0139c8e8cc404ce7fc448785677cc94c529fabd3c63a9b339"
   },
   {
    "arquivo": ".gitignore",
@@ -92,23 +92,23 @@
   },
   {
    "arquivo": "README.es.md",
-   "sha256": "97eefad368fa69d97c20c632834f2521cbca682fb9ba8891fc1a1db1d5fd159e"
+   "sha256": "c6f094c6ca9485f93cfc41aefbabbf2fa771c168750d040aa545a4202244d72a"
   },
   {
    "arquivo": "README.he.md",
-   "sha256": "8a834de4b8833621a7cb84ff87a3b1d8ecf9624dbf97fa5836372a2f803d8725"
+   "sha256": "e7069b573ffa626e7636763999d32c56436edf794d42905aed78a0acdf187fdf"
   },
   {
    "arquivo": "README.it.md",
-   "sha256": "77d2294ecf982a8ec9840b27a60b4b1edc97d5575c25ec63e58df5f480cac967"
+   "sha256": "577b9dbf5254eeac6d7aa2eb4fa03ed181cea285f21f3325c1c67fa5f3b2b082"
   },
   {
    "arquivo": "README.md",
-   "sha256": "b8ccbdbe78f74a77275ae05a412152e7912cf7cf6d96163f66442bc82d53c7fc"
+   "sha256": "9bafbbdcfc4947399d596f5e0b026909b345a2654b27ddcb575b51a58758e128"
   },
   {
    "arquivo": "README.pt-BR.md",
-   "sha256": "e59aa3cd81b6cab52c33365c080f701ee5948c7d7b5545d5787b79679df28f90"
+   "sha256": "6602b5cd16b45bd4a27797d83ca5ab737a260244a28d08d55c9533e174a72489"
   },
   {
    "arquivo": "REPRODUCIBILITY.md",
@@ -120,7 +120,7 @@
   },
   {
    "arquivo": "SECURITY.md",
-   "sha256": "9dcfe862d88c74ed6c862bdbfd2c6a18eff4de638304f2d4acb9baa5eaf7b751"
+   "sha256": "ae6801880100c378469951a66c11a2fb143c5d421388978de0971b89b58b2ecd"
   },
   {
    "arquivo": "analysis/article-numbers/README.md",
@@ -2307,6 +2307,10 @@
    "sha256": "c2466ae5774cf30eb391e86bf355c16290999772a93b15cad13af288633dc55f"
   },
   {
+   "arquivo": "docs/adr/0010-open-static-analysis-alerts-and-informational-lint.md",
+   "sha256": "fe46f5aab6598a79db4537e3584155c4a5cb72e675e86b35ae5a2866139b00ca"
+  },
+  {
    "arquivo": "docs/adr/README.md",
    "sha256": "90cb6824e7a8b097949d4d4050e821e923373374662f58f1758f11f22a7961e3"
   },
@@ -2920,7 +2924,7 @@
   },
   {
    "arquivo": "manifest/SHA256SUMS.txt",
-   "sha256": "fe945ec8b4b7982e984d259f979f6fe3acc864c2caff9b3bbf17a00af2d20ab0"
+   "sha256": "d818d0be5cb6979a4bf5c6c1aca28982863318d123d0bcb1e43189e1181c9ff4"
   },
   {
    "arquivo": "paper_numbers.json",
