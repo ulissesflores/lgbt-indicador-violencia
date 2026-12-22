@@ -1,5 +1,7 @@
 # Contributing
 
+**English** · [Português (Brasil)](docs/community/CONTRIBUTING.pt-BR.md) · [Español](docs/community/CONTRIBUTING.es.md) · [Italiano](docs/community/CONTRIBUTING.it.md) · [עברית](docs/community/CONTRIBUTING.he.md)
+
 This repository is the study package of a published paper. The most useful contribution is a check: a number that
 does not match, a reading the data do not support, a source that says something else. Every change after publication
 becomes a dated correction ([ADR 0005](docs/adr/0005-corrections-as-dated-errata-not-rewritten-tags.md)).
@@ -45,3 +47,5 @@ Not accepted: changes to pre-registrations (they are locked by hash,
 raw official microdata ([ADR 0002](docs/adr/0002-official-microdata-and-nominal-data-are-not-redistributed.md)).
 
 Contributions are licensed under the terms in [`NOTICE`](NOTICE): Apache-2.0 for code, CC BY 4.0 for data and text.
+
+Participation is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).

@@ -1,7 +1,23 @@
 {
- "chain_hash": "a2af3c8477ae5f3b46da12ff9758558401e23fc6c979947935644e12c25ea4b2",
- "n_arquivos": 771,
+ "chain_hash": "7befd4a9b6f76d6f160a68b7f7340f564028075db40d3e0fdd5e40d382b1fa7c",
+ "n_arquivos": 785,
  "arquivos": [
+  {
+   "arquivo": ".github/ISSUE_TEMPLATE/bug_report.yml",
+   "sha256": "897c823c856ada854543b0e2f5141fe5bcb2bce5e76e66ab482e691df102b049"
+  },
+  {
+   "arquivo": ".github/ISSUE_TEMPLATE/config.yml",
+   "sha256": "4314c1a79b31ed128856f797736f731333d9421017785be2ed930ce3a7743add"
+  },
+  {
+   "arquivo": ".github/ISSUE_TEMPLATE/result_mismatch.yml",
+   "sha256": "121bd603624575b59481d7dac6462c873e1053cce981b5c9b279b002407a80f3"
+  },
+  {
+   "arquivo": ".github/PULL_REQUEST_TEMPLATE.md",
+   "sha256": "93ed5fc87e56f8d943164da055885b977bd64f381b8066dde9d86ac65d1cb702"
+  },
   {
    "arquivo": ".github/dependabot.yml",
    "sha256": "ba6e2c148b291ca4f839c115a701396b473390a2c49d3e23b5876ce544621bd7"
@@ -16,7 +32,7 @@
   },
   {
    "arquivo": ".github/workflows/verify.yml",
-   "sha256": "8cafec1b5fe2fee5095b3fa8f235363072ad1c0a3ca9d9f543f21732c30e12a5"
+   "sha256": "1db84b135c6eee85d67bfc12cf7f606108dd0557eb00d79056e43f4e10d53389"
   },
   {
    "arquivo": ".gitignore",
@@ -35,8 +51,12 @@
    "sha256": "32e7f870c0b38d6eeaa174e155b7e411da70f2158638d49b6357f31c1472b116"
   },
   {
+   "arquivo": "CODE_OF_CONDUCT.md",
+   "sha256": "8f45138026f84186e8d7085bc7fa6eea0b700bd8d3b82f9fb7c780a59f469923"
+  },
+  {
    "arquivo": "CONTRIBUTING.md",
-   "sha256": "481a5aa9201e3fcd89024d5a8e119aa497506523ed5b71d03684afa5a5034f59"
+   "sha256": "3ee8718570bcdc14329020cda05d441853eb8d103f0e23b963375931a0dc95e4"
   },
   {
    "arquivo": "LICENSE",
@@ -96,7 +116,7 @@
   },
   {
    "arquivo": "REUSE.toml",
-   "sha256": "a376af36af8edb98244eaa744cf7c4082f4ec6002b66c6f82664c43346d863ec"
+   "sha256": "12bf46b2598c64bcbe6728d5073f76839932072d615d6daadc0d2f66f454f014"
   },
   {
    "arquivo": "SECURITY.md",
@@ -2283,12 +2303,48 @@
    "sha256": "458cc4b3976cb5ac1a7855e9e53e88e47ca2e5d1af741c3e32e5bbb834e00db1"
   },
   {
+   "arquivo": "docs/adr/0009-community-health-files-and-a-private-conduct-channel.md",
+   "sha256": "c2466ae5774cf30eb391e86bf355c16290999772a93b15cad13af288633dc55f"
+  },
+  {
    "arquivo": "docs/adr/README.md",
-   "sha256": "cd708a899f09731b5c03aadabab0d8edd014137723d30feae4ec7fcb970ae573"
+   "sha256": "90cb6824e7a8b097949d4d4050e821e923373374662f58f1758f11f22a7961e3"
   },
   {
    "arquivo": "docs/code-reference.md",
    "sha256": "09d2f1ffdc9881b4b56b7ad07c9d9c7b050fcb1fae47c6aed528b9fd00053448"
+  },
+  {
+   "arquivo": "docs/community/CODE_OF_CONDUCT.es.md",
+   "sha256": "219a6cd3558966593314af202df06845e9688bccaa70edade27e5fb0280eaccc"
+  },
+  {
+   "arquivo": "docs/community/CODE_OF_CONDUCT.he.md",
+   "sha256": "f36467e431ded02ace33662386b0bd75b10efc3d97f5c61d674d6b7a3939ccbd"
+  },
+  {
+   "arquivo": "docs/community/CODE_OF_CONDUCT.it.md",
+   "sha256": "c933aa5d40df96f9e4e9eec089642757b8cf18445ba7c0bc3d5f6c93eb954e1a"
+  },
+  {
+   "arquivo": "docs/community/CODE_OF_CONDUCT.pt-BR.md",
+   "sha256": "d7f0eb0fa565a12251ef97acf1e09eaa1d3b1b3ec5d702494b1aabc9191e1495"
+  },
+  {
+   "arquivo": "docs/community/CONTRIBUTING.es.md",
+   "sha256": "28c045e33c1eec6b7597f5454618e3fb61f1d80b81786c8d1a88ac42dd55e73a"
+  },
+  {
+   "arquivo": "docs/community/CONTRIBUTING.he.md",
+   "sha256": "7b6f65d8b80ded41ef92a850a9968ec193a18781ecf532656f63522dfcf63703"
+  },
+  {
+   "arquivo": "docs/community/CONTRIBUTING.it.md",
+   "sha256": "ddd1c844f970f8d73f44c9bd596575139b7ebe8da315e0f45fadeab288446dc1"
+  },
+  {
+   "arquivo": "docs/community/CONTRIBUTING.pt-BR.md",
+   "sha256": "2b0c93624a7738879e9acfab2af596d0e4a24f6c151305ff0008e53aecf6e73e"
   },
   {
    "arquivo": "docs/corrections-files.tsv",
@@ -2864,7 +2920,7 @@
   },
   {
    "arquivo": "manifest/SHA256SUMS.txt",
-   "sha256": "dc9cdf5f802875481891edeea4b142f0c769c96dc606c8f0a5bfeb891ad43c2f"
+   "sha256": "fe945ec8b4b7982e984d259f979f6fe3acc864c2caff9b3bbf17a00af2d20ab0"
   },
   {
    "arquivo": "paper_numbers.json",
@@ -2960,7 +3016,7 @@
   },
   {
    "arquivo": "scripts/registra_run.py",
-   "sha256": "e0b658aab9fa27227247b6507acfc927eac29ebe08e999ec42640e3441856aad"
+   "sha256": "7e028512bc67eca27341fbbb76991773f083e0d7619168fcd2a70cfe0b426969"
   },
   {
    "arquivo": "scripts/reproduzir.py",
