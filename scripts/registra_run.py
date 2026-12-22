@@ -5,7 +5,8 @@
 Runs the provenance verification and stops if it does not report a verified seal. Otherwise it
 creates a run folder named by the UTC time and writes a manifest with the git commit, whether
 the working tree is dirty, the chain hash, the number of sealed files, platform and Python
-details and the pip freeze of the running environment, plus a checksum file for the seal files
+details and the pip freeze of the running environment (it refuses to write the record when
+that list is empty), plus a checksum file for the seal files
 and the requirement files. The run folder is outside the seal because it stores the chain hash.
 
 Inputs
@@ -79,6 +80,13 @@ def main() -> int:
     chain = linha.split()[2]
     agora = datetime.now(UTC)
     run_id = agora.strftime("%Y%m%dT%H%M%SZ")
+    freeze = subprocess.run(
+        [sys.executable, "-m", "pip", "freeze"], capture_output=True, text=True
+    ).stdout.split()
+    if not freeze:
+        # Sem a lista de pacotes o registro nao prova o ambiente: recusa em vez de gravar vazio.
+        print("[FALHA] pip freeze vazio: rode no ambiente de requirements.lock, com pip instalado")
+        return 1
     pasta = RAIZ / "runs" / run_id
     pasta.mkdir(parents=True)
     commit = subprocess.run(
@@ -89,9 +97,6 @@ def main() -> int:
             ["git", "status", "--porcelain"], cwd=RAIZ, capture_output=True, text=True
         ).stdout
     )
-    freeze = subprocess.run(
-        [sys.executable, "-m", "pip", "freeze"], capture_output=True, text=True
-    ).stdout.split()
     manifesto = {
         "run_id": run_id,
         "created_utc": agora.isoformat(),

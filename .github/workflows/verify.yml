@@ -67,6 +67,8 @@ jobs:
       - run: pip install -r requirements.txt pytest
       # 1. integridade: o selo commitado confere com os arquivos (verification-first)
       - run: python -I make_provenance.py --verify
+      # 1b. cada registro de execução em runs/ traz o freeze completo do ambiente (lista vazia = retrocesso de proveniência)
+      - run: python -I -c "import json,pathlib,sys; bad=[str(p) for p in sorted(pathlib.Path('runs').glob('*/manifest.json')) if not json.loads(p.read_text(encoding='utf-8'))['environment']['pip_freeze']]; print('empty pip_freeze:', bad or 'none'); sys.exit(1 if bad else 0)"
       # 2. testes que travam os números publicados, só sobre os derivados distribuídos (sem microdado bruto, sem rede)
       - run: pytest -q
       # 3. recálculo na réplica (Trilha 1) + testes + selo, o mesmo comando do README; falha se algum arquivo divergir
