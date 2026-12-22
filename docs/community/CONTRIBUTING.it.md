@@ -45,6 +45,7 @@ Sono benvenute per la documentazione, le traduzioni dei README da parte di madre
 - `python3 -m pytest -q` passa (i test leggono solo i dati derivati distribuiti). `run_all.py` si ferma al controllo di
   integrità dopo qualsiasi modifica, per scelta progettuale: il sigillo viene ricostruito una volta per versione
   dall'autore;
+- una funzionalità nuova (uno script, un controllo, un'analisi) arriva con un test in `tests/`, aggiunto nella stessa pull request;
 - codice, commenti e colonne dei dati mantengono il portoghese dello studio
   ([ADR 0006](../adr/0006-code-and-data-in-portuguese-documentation-in-english.md)).
 

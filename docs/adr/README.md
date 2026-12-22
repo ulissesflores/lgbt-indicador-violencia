@@ -17,3 +17,4 @@ Nygard, with an explicit list of alternatives.
 | [0007](0007-readme-art-drawn-from-the-sealed-data.md) | README art drawn by code from the sealed data | 2026-11-24 | Accepted |
 | [0008](0008-the-article-certifies-the-v1.3.0-seal.md) | The article certifies the v1.3.0 seal; later commits carry their own | 2026-11-28 | Accepted |
 | [0009](0009-community-health-files-and-a-private-conduct-channel.md) | Community-health files and a private conduct channel | 2026-12-22 | Accepted |
+| [0011](0011-best-practices-answers-in-a-file-inside-the-seal.md) | The Best Practices answers live in `.bestpractices.json`, inside the seal | 2026-12-22 | Accepted |

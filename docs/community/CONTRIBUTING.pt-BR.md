@@ -44,6 +44,7 @@ São bem-vindos para a documentação, as traduções dos READMEs por falantes n
   (configuração em `pyproject.toml`);
 - `python3 -m pytest -q` passa (os testes leem apenas os dados derivados distribuídos). `run_all.py` para na
   verificação de integridade após qualquer edição, intencionalmente: o selo é refeito uma vez por versão pelo autor;
+- funcionalidade nova (um script, uma verificação, uma análise) vem com um teste em `tests/`, adicionado no mesmo pull request;
 - código, comentários e colunas de dados mantêm o português do estudo
   ([ADR 0006](../adr/0006-code-and-data-in-portuguese-documentation-in-english.md)).
 
