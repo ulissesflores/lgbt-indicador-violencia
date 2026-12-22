@@ -43,7 +43,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[4])  # raiz configurável
-import fcntl, hashlib, json, os, subprocess, sys, time, urllib.parse
+import fcntl, hashlib, os, subprocess, sys, time, urllib.parse
 RAW = (REPO_ROOT + "/sources/public/q1-textointegral/discurso/midia/gdelt")
 LOCK = (REPO_ROOT + "/sources/public/q1-textointegral/discurso/.gdelt.lock")
 BASE = "https://api.gdeltproject.org/api/v2/doc/doc"

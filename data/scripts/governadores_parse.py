@@ -43,7 +43,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[2])  # raiz configurável
-import csv, datetime, glob, html, json, os, re, sys
+import datetime, html, json, os, re, sys
 
 BASE = REPO_ROOT
 GOV = os.path.join(BASE, "sources/public/p2-f8-dados-uf/governadores")

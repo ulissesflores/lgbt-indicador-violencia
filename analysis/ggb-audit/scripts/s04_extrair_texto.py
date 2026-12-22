@@ -43,7 +43,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[3])  # raiz configurável
-import csv, re, html, unicodedata
+import csv, re, unicodedata
 from html.parser import HTMLParser
 from pathlib import Path
 ROOT = Path(REPO_ROOT)
@@ -93,6 +93,5 @@ for r in rows:
     out.append(d)
 with (OUT/"fonte_checks.csv").open("w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(out[0].keys())); w.writeheader(); w.writerows(out)
-from collections import Counter
 print("arquivos validos:", sum(d["arquivo"] for d in out), "| offline_wb removidos:", sum(d["offline_wb"] for d in out))
 print("nome presente:", sum(d["nome_presente"] for d in out), "| termo morte:", sum(d["termo_morte"] for d in out))

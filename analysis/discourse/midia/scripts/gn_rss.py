@@ -49,7 +49,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[4])  # raiz configurável
-import csv, datetime, hashlib, json, os, re, sys, time, urllib.parse, urllib.request, urllib.error
+import datetime, hashlib, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dicionario as d

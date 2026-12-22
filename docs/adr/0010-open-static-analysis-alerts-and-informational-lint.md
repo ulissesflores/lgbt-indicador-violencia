@@ -21,9 +21,10 @@ that read saved web pages and turn them into plain text before counting or quoti
   against saved pages).
 
 The pages are not distributed (ADR 0002), `run_all.py` does not run these scripts, and the files they write are frozen
-evidence ([`REPRODUCIBILITY.md`](../../REPRODUCIBILITY.md), "Two seals"). The `lint-pesquisa` job of `verify.yml` lists
-434 ruff findings (E, F, W, B) in 91 research scripts; 32 of those scripts (152 findings) have their SHA-256
-recorded in `paper_numbers.json`.
+evidence ([`REPRODUCIBILITY.md`](../../REPRODUCIBILITY.md), "Two seals"). The `lint-pesquisa` job of `verify.yml` listed
+434 ruff findings (E, F, W, B) in 91 of the 182 Python files (34,335 lines): 1.26 per 100 lines, above the 1 per 100 that
+the OpenSSF "warnings_fixed" criterion tolerates. 152 of them were in 32 scripts whose SHA-256 is recorded in
+`paper_numbers.json`.
 
 ## Decision
 
@@ -33,21 +34,28 @@ recorded in `paper_numbers.json`.
    no HTML is written out, trusted or executed, so a tag that slips through changes a count at worst. They are to be dismissed on GitHub with this
    reason, not hidden in the code.
 3. `lint-pesquisa` keeps `--exit-zero` (the job is a list, not a gate) and loses `continue-on-error: true`: that flag
-   added nothing to `--exit-zero` except hiding a failure of the tool itself. The 434 findings stay open and are counted
-   here; the strict `lint` job (ruff, ruff format, interrogate) covers the infrastructure code and blocks.
-4. `SECURITY.md` names the private vulnerability report of the repository, and the README section that holds the install
+   added nothing to `--exit-zero` except hiding a failure of the tool itself. The strict `lint` job (ruff, ruff format,
+   interrogate) covers the infrastructure code and blocks.
+4. 100 of the 434 findings are fixed in 21 research scripts that nothing pins, with edits that do not change what a
+   script does: unused imports removed, `zip(...)` given the `strict=False` it already had, unused loop variables
+   renamed with a leading underscore, trailing whitespace, f-strings without a placeholder, a useless semicolon and
+   invalid escape sequences written as raw strings. The 334 that remain (0.97 per 100 lines, 1.11 per 100 non-blank
+   lines) are in scripts whose bytes are pinned elsewhere: the SHA-256 in `paper_numbers.json`, the version 1.3.0 errata
+   table `docs/corrections-files.tsv` (checked by `tests/test_integridade.py`) or the pre-registration seal of the
+   disque100 collection; they stay as they are.
+5. `SECURITY.md` names the private vulnerability report of the repository, and the README section that holds the install
    and run commands says so in its title.
 
 ## Alternatives considered
 
 - Fix the five expressions (`re.IGNORECASE`, `</script\s*>`) and re-seal: rejected for now. It is the right change if the
   saved pages are ever regenerated and the outputs are compared byte for byte.
-- Fix the 434 findings: rejected. Most are unused imports and unused loop variables in scripts whose bytes are recorded
-  in the seal and, for 32 of them, in the article's number map; fixing them was not shown to leave a result unchanged.
+- Fix all 434 findings: rejected. The 334 left are in scripts whose bytes are recorded in the article's number map, in
+  the errata table of version 1.3.0 or in a pre-registration seal; editing them would break those records.
 
 ## Consequences
 
 - Five high code-scanning alerts stay open until they are dismissed with the reason in point 2.
-- A new script in the research folders adds findings to the list; the list is not a gate.
-- The seal of `main` changes (previous chain hash began with `7befd4a9`, 785 files); the seal of version 1.3.0 stays in
+- The warning rate is just under the tolerated 1 per 100 lines; a new research script that adds findings can push it over, and the list is not a gate.
+- The seal of `main` changes (previous chain hash began with `7befd4a9`, 785 files; the first commit of this change was sealed at `920140a3`, 786 files); the seal of version 1.3.0 stays in
   `timestamps/seal-v1.3.0.json`.

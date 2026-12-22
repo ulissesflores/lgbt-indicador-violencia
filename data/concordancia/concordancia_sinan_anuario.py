@@ -46,7 +46,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[2])  # raiz configurável
-import csv, collections, math, os
+import csv, os
 import numpy as np
 from scipy.stats import spearmanr, pearsonr
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
@@ -73,7 +73,7 @@ for i,ano in enumerate([2022,2023,2024,2025]):
     rho,p=spearmanr(xs,ys); rl,pl=pearsonr(np.log1p(xs),np.log1p(ys))
     ratio=np.median(ys[xs>0]/xs[xs>0])
     L.append(f"| {ano} | {len(xs)} | {rho:.2f} (p={p:.3f}) | {rl:.2f} (p={pl:.3f}) | {ratio:.2f} | {na} | {zero} |")
-    ax=axs[i]; ax.scatter(xs+1,ys+1); [ax.annotate(u,(x+1,y+1),fontsize=7) for u,x,y in zip(ufs,xs,ys)]
+    ax=axs[i]; ax.scatter(xs+1,ys+1); [ax.annotate(u,(x+1,y+1),fontsize=7) for u,x,y in zip(ufs,xs,ys, strict=False)]
     ax.set_xscale('log'); ax.set_yscale('log'); ax.set_title(f"{ano}: Sinan (x) vs BO (y), log1p"); ax.plot([1,1e4],[1,1e4],'k--',lw=0.5)
 plt.tight_layout(); plt.savefig(f"{OUT}/fig-concordancia.png",dpi=120)
 with open(f"{OUT}/concordancia_uf_ano.csv","w",newline="") as f:

@@ -65,7 +65,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[3])  # raiz configurável
-import csv, math, os, sys, json, collections, itertools
+import csv, math, os, json, collections, itertools
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))          # .../ideologia
@@ -247,7 +247,7 @@ def onda_de(fonte, y):
             if t <= y <= t + 3: return (t, 'mandato da eleicao (t..t+3)')
         return None
     base = {'PREPPS': 2018, 'CHES': 2020, 'GPS': 2019}[fonte.split('_')[0]]
-    return (base, f'janela +-2 anos da onda') if abs(y - base) <= 2 else None
+    return (base, 'janela +-2 anos da onda') if abs(y - base) <= 2 else None
 
 def score_row(fonte, y, lin):
     ow = onda_de(fonte, y)
@@ -291,7 +291,7 @@ with open(f"{ROOT}/ideologia_ondas_observadas.csv", "w", newline='', encoding='u
                         sd=round(o['sd'], 3) if o['sd'] is not None else '', n=o['n'] if o['n'] is not None else '', nota=o['nota']))
 
 with open(f"{ROOT}/ideologia_aliases.csv", "w", newline='', encoding='utf-8') as f:
-    w = csv.writer(f); w.writerow(['rotulo_nos_csv_de_governadores', 'linhagem', 'rotulos_vigentes']);
+    w = csv.writer(f); w.writerow(['rotulo_nos_csv_de_governadores', 'linhagem', 'rotulos_vigentes'])
     for a, l in sorted(ALIAS.items()): w.writerow([a, l, ';'.join(f'{r} {x}-{y}' for r, x, y in JANELA[l])])
 
 # ------------------------------------------------------------------ correlacoes
@@ -305,7 +305,7 @@ def ranks(v):
     return r
 def pearson(a, b):
     ma, mb = mean(a), mean(b); sa = math.sqrt(sum((x - ma) ** 2 for x in a)); sb = math.sqrt(sum((x - mb) ** 2 for x in b))
-    return sum((x - ma) * (y - mb) for x, y in zip(a, b)) / (sa * sb) if sa and sb else None
+    return sum((x - ma) * (y - mb) for x, y in zip(a, b, strict=False)) / (sa * sb) if sa and sb else None
 def fisher_ci(r, n):
     if r is None or n < 4 or abs(r) >= 1: return ('', '')
     z = math.atanh(r); se = 1 / math.sqrt(n - 3); return (round(math.tanh(z - 1.96 * se), 3), round(math.tanh(z + 1.96 * se), 3))

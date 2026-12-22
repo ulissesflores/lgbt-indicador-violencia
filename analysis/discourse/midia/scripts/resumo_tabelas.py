@@ -42,7 +42,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[4])  # raiz configurável
-import csv, json, sys
+import csv, json
 from collections import defaultdict, Counter
 B = (REPO_ROOT + "/analysis/discourse/midia")
 rows = list(csv.DictReader(open(B + "/contagens.csv")))

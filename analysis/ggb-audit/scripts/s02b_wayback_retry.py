@@ -63,7 +63,7 @@ print("pendentes:", len(rows))
 log = []
 for i, r in enumerate(rows):
     u = clean(r["link"]); res = dict(id=r["id"], resultado="")
-    for tent in range(2):
+    for _tent in range(2):
         try:
             req = urllib.request.Request("https://web.archive.org/web/2019id_/" + u, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=25, context=ctx) as resp:

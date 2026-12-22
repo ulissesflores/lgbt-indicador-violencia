@@ -318,7 +318,7 @@ def figura1() -> None:
                         ecolor=cor, elinewidth=1.8, capsize=2.5, label=rot)
         VALORES.setdefault("fig1", {})[grupo] = {
             "pontos": [float(v) for v in eb.lines[0].get_xdata()], "ic": erros_de(eb)}
-        for k, xv, yv in zip(ordem, xs, y):
+        for k, xv, yv in zip(ordem, xs, y, strict=False):
             a.annotate(f"{br(xv, 2)}%", (d[k][grupo + "_ic"][1], yv + dy), xytext=(4, -3),
                        textcoords="offset points", fontsize=MIN_PT, color=INK)
     a.set_yticks(y, [nomes[k] for k in ordem], fontsize=9)
@@ -332,7 +332,7 @@ def figura1() -> None:
     a.set_title("(a) Quantos sofreram", loc="left", fontsize=9.5, fontweight="bold", color=INK)
     a.set_ylim(-0.6, 2.75)
     seta(a, f"{br(d['física']['rp'], 1)} vezes mais", (d["física"]["lgb"] + 0.6, y[0] + off + 0.12), (27, y[0] + 0.5), va="center")
-    for tipo, mk, rot in (("rp", "o", "razão bruta"), ("rpaj", "s", "razão ajustada")):
+    for tipo, _mk, rot in (("rp", "o", "razão bruta"), ("rpaj", "s", "razão ajustada")):
         dy = off if tipo == "rp" else -off
         xs = [d[k][tipo] for k in ordem]
         lo = [d[k][tipo] - d[k][tipo + "_ic"][0] for k in ordem]
@@ -340,7 +340,7 @@ def figura1() -> None:
         fn = estat_vazado if tipo == "rp" else estat_cheio
         eb = fn(b, xs, [v + dy for v in y], xerr=[lo, hi], label=rot)
         VALORES["fig1"][tipo] = {"pontos": [float(v) for v in eb.lines[0].get_xdata()], "ic": erros_de(eb)}
-        for k, xv, yv in zip(ordem, xs, y):
+        for k, xv, yv in zip(ordem, xs, y, strict=False):
             b.annotate(br(xv, 2), (d[k][tipo + "_ic"][1], yv + dy), xytext=(4, -3),
                        textcoords="offset points", fontsize=MIN_PT, color=INK)
     b.set_xscale("log")
@@ -397,7 +397,7 @@ def figura2() -> None:
         vals = [100 * float(r[col]) for r in rows]
         bars = ax.barh([y + (1 - j) * h for y in ys], vals, height=h - 0.03, color=cor, label=rot)
         VALORES["fig2"][col] = [float(p.get_width()) for p in bars]
-        for p, v in zip(bars, vals):
+        for p, v in zip(bars, vals, strict=False):
             ax.text(v + 0.4, p.get_y() + p.get_height() / 2, f"{br(v)}%", va="center", fontsize=MIN_PT, color=INK)
     ax.set_yticks(ys, rotulos, fontsize=MIN_PT)
     ax.set_xlabel("Mortes declaradas ÷ mortes esperadas (%)", fontsize=MIN_PT + 0.5)
@@ -467,8 +467,8 @@ def figura3() -> None:
         VALORES["fig3"][desf] = {"grupos": gs, "pontos": [float(v) for v in eb.lines[0].get_xdata()], "ic": erros_de(eb)}
     # r35: o rotulo (IC da barra cheia) comeca depois da ponta mais a direita das duas barras do grupo, com 8 pt de folga; antes
     # ele partia da ponta da barra cheia e a ponta da barra vazada, logo abaixo, encostava no inicio do texto
-    ic_vazado = dict(zip(VALORES["fig3"]["agressao_mais_indet_ln"]["grupos"], VALORES["fig3"]["agressao_mais_indet_ln"]["ic"]))
-    for g, (l_, h_) in zip(VALORES["fig3"]["registrado_ln"]["grupos"], VALORES["fig3"]["registrado_ln"]["ic"]):
+    ic_vazado = dict(zip(VALORES["fig3"]["agressao_mais_indet_ln"]["grupos"], VALORES["fig3"]["agressao_mais_indet_ln"]["ic"], strict=False))
+    for g, (l_, h_) in zip(VALORES["fig3"]["registrado_ln"]["grupos"], VALORES["fig3"]["registrado_ln"]["ic"], strict=False):
         x_rot = max(h_, ic_vazado.get(g, (0, h_))[1])
         a.annotate(f"{br(l_)}% a +{br(h_)}%", (x_rot, y[grupos.index(g)] + off), xytext=(8, -3), textcoords="offset points", fontsize=F3, color=INK)
     a.axvline(0, color=INK2, lw=0.9, ls="--")
@@ -498,7 +498,7 @@ def figura3() -> None:
     eb = estat_cheio(b, pts, yb, xerr=[lo, hi])
     VALORES["fig3"]["event_study"] = {"rotulos": [f"{r['desenho']}|{r['direcao']}" for r in c03],
                                       "pontos": [float(v) for v in eb.lines[0].get_xdata()], "ic": erros_de(eb)}
-    for xv, yv in zip(pts, yb):
+    for xv, yv in zip(pts, yb, strict=False):
         b.annotate(f"{br(xv)}%", (xv, yv), xytext=(0, 7), textcoords="offset points", fontsize=F3, color=INK, ha="center")
     b.axvline(0, color=INK2, lw=0.9, ls="--")
     b.set_yticks(yb, rot_ev, fontsize=F3)
@@ -548,7 +548,7 @@ def figura6() -> None:
         ax.text(5, -2.0, "cada quadrado = 1 em 100 adultos", ha="center", va="top", fontsize=MIN_PT, color=INK2)
     ax = fig.add_subplot(gs[0, 2])
     pontos, ics = [], []
-    for y, (tipo, fn, rot) in zip((1, 0), (("rp", estat_vazado, "razão direta (bruta)"), ("rpaj", estat_cheio, "razão ajustada"))):
+    for y, (tipo, fn, rot) in zip((1, 0), (("rp", estat_vazado, "razão direta (bruta)"), ("rpaj", estat_cheio, "razão ajustada")), strict=False):
         v, (lo, hi) = d[tipo], d[tipo + "_ic"]
         eb = fn(ax, [v], [y], xerr=[[v - lo], [hi - v]])
         pontos.append(float(eb.lines[0].get_xdata()[0])), ics.append(erros_de(eb)[0])
@@ -598,11 +598,11 @@ def figura8() -> None:
     fig, ax = plt.subplots(figsize=(7.2, 3.4))
     y = list(range(4))[::-1]
     bars = ax.barh(y, [media[g] for g in GRUPOS_SIM], height=0.58, color=[COR_SIM[g] for g in GRUPOS_SIM])
-    pts = ax.scatter([v for g in GRUPOS_SIM for v in asr[g].values()], [yy for g, yy in zip(GRUPOS_SIM, y) for _ in range(3)],
+    pts = ax.scatter([v for g in GRUPOS_SIM for v in asr[g].values()], [yy for g, yy in zip(GRUPOS_SIM, y, strict=False) for _ in range(3)],
                      s=60, marker="|", linewidths=1.6, color=INK, zorder=3)
     ref = media["Mulheres não negras"]
     ax.text(66, 3.62, "vezes a taxa de\nmulheres não negras", va="bottom", ha="left", fontsize=MIN_PT, color=INK2)
-    for g, yy, p in zip(GRUPOS_SIM, y, bars):
+    for g, yy, p in zip(GRUPOS_SIM, y, bars, strict=False):
         v = p.get_width()
         ax.text(max(asr[g].values()) + 2.0, yy, f"{br(v)}", va="center", ha="left", fontsize=11.5, fontweight="bold", color=INK)
         ax.text(66, yy, f"×{br(v / ref)}", va="center", ha="left", fontsize=11.5, color=INK)
@@ -637,7 +637,7 @@ def figura9() -> None:
     fig.subplots_adjust(left=0.14, right=0.66, top=0.9, bottom=0.2)
     y = list(range(len(grupos)))[::-1]
     azuis, pts, lims = [], [], []
-    for g, yy in zip(grupos, y):
+    for g, yy in zip(grupos, y, strict=False):
         b, lo_b, hi_b = c02[(g, "registrado_ln")]
         pt, lo, hi = pct5(b), pct5(lo_b), pct5(hi_b)
         lims.append((lo, hi))
@@ -691,7 +691,7 @@ def figura10() -> None:
     b = fig.add_subplot(gs[1, 0])
     c = fig.add_subplot(gs[1, 1])
     VALORES["fig10"] = {"observado": [float(v) for v in obs.values()], "cenarios": {}}
-    for (nome, par), cor, (ls, lw) in zip(js["cenarios"].items(), cores, estilos):
+    for (nome, par), cor, (ls, lw) in zip(js["cenarios"].items(), cores, estilos, strict=False):
         k = nome[:2]
         g, i0, h = par["g"], par["I0_2022"], par["h_registro"]
         r_mod = [i0 * (1 + g) ** tt * p0 * (1 + h) ** tt for tt in t]
@@ -710,7 +710,7 @@ def figura10() -> None:
     ob = a.plot(anos, list(obs.values()), "D", color=INK, ms=7, zorder=5, label="registrado de fato (Anuário FBSP)")[0]
     VALORES["fig10"]["observado_plotado"] = [float(v) for v in ob.get_ydata()]
     mod1 = VALORES["fig10"]["cenarios"]["S1"]["registro_modelo"]
-    for an, v, mv in zip(anos, obs.values(), mod1):
+    for an, v, mv in zip(anos, obs.values(), mod1, strict=False):
         a.annotate(miles(v), (an, v), xytext=(0, 12 if v > mv else -18), textcoords="offset points", ha="center", fontsize=MIN_PT + 0.5,
                    color=INK, fontweight="bold")
     a.set_xticks(anos)
@@ -790,7 +790,7 @@ def figura11() -> None:
     fam = [f for f, _ in FAMILIAS]
     ghost = a.barh(y, [d["v1"][f] for f in fam], height=0.72, color=PALETA["excl"], label="dicionário pré-registrado (casa palavras demais)")
     sol = a.barh(y, [d["v2"][f] for f in fam], height=0.4, color=PALETA["estat"], label="dicionário revisto (contagem usada)")
-    for f, yy in zip(fam, y):
+    for f, yy in zip(fam, y, strict=False):
         a.text(d["v1"][f] + 12, yy, f"{d['v1'][f]}", va="center", fontsize=MIN_PT, color=INK2)
         v2 = d["v2"][f]
         a.text(1.04, yy, f"{v2} falas  ({br(10000 * v2 / d['denominador'])} por 10 mil)", transform=a.get_yaxis_transform(),
@@ -812,7 +812,7 @@ def figura11() -> None:
               (lit["b"], lit["n2"], "linha de base: outras estatísticas\nde plenário na Câmara", "o", False, PALETA["ref"])]
     yb = [3, 2, 1, 0]
     pts, ics = [], []
-    for (k, n, rot, mk, oco, cor), yy in zip(linhas, yb):
+    for (k, n, _rot, mk, oco, cor), yy in zip(linhas, yb, strict=False):
         lo, hi = wilson(k, n)
         eb = b.errorbar([100 * k / n], [yy], xerr=[[max(0.0, 100 * k / n - 100 * lo)], [100 * hi - 100 * k / n]], fmt=mk, ms=7, mfc="white" if oco else cor, mec=cor,
                         mew=1.8, color=cor, ecolor=cor, elinewidth=2.2, capsize=3, clip_on=False)
@@ -854,7 +854,7 @@ def ler_triangulacao() -> dict:
         out["mc"][m.group(1)] = [float(m.group(2)), float(m.group(3)), float(m.group(4))]
     for m in re.finditer(r"\| (20\d\d) \| ([\d,]+) \| ([\d.]+)% \| ([\d.]+)% \| ([\d.]+) \| ([\d.]+)% \| ([\d.]+)% \| ([\d.]+)% \|", md):
         out["sinan"][int(m.group(1))] = {"valida": float(m.group(3)), "pct": float(m.group(4)), "pior": float(m.group(7)), "melhor": float(m.group(8))}
-    for m, ano in zip(re.finditer(r"precisariam ter ([\d.]+)% LGB\+", md), (2023, 2024)):
+    for m, ano in zip(re.finditer(r"precisariam ter ([\d.]+)% LGB\+", md), (2023, 2024), strict=False):
         out["necessaria"][ano] = float(m.group(1))
     c05 = (FONTES / "c05_razao_direta.md").read_text(encoding="utf-8")
     m = re.search(r"\| \(b\) só hetero ou LGB\+ \(comparável ao Sinan\) \| total \| \d+ \| \d+ \| ([\d.]+) \|.*?\| \[([\d.]+); ([\d.]+)\] \|", c05)
@@ -876,7 +876,7 @@ def figura13() -> None:
     fig.subplots_adjust(left=0.3, right=0.72, top=0.92, bottom=0.2)
     y = list(range(len(linhas)))[::-1]
     pts, ics, pm = [], [], []
-    for (rot, v, fn, ano), yy in zip(linhas, y):
+    for (_rot, v, fn, ano), yy in zip(linhas, y, strict=False):
         if ano is None:
             eb = fn(ax, [v[0]], [yy], xerr=[[v[0] - v[1]], [v[2] - v[0]]])
             pts.append(float(eb.lines[0].get_xdata()[0])), ics.append(erros_de(eb)[0])
@@ -966,7 +966,7 @@ def figura14() -> None:
     rows = [r for r in ler_csv("concordancia_v2.csv") if r["especificacao"].startswith("S0 principal")]
     anos = [int(r["ano"]) for r in rows]
     yb = list(range(len(rows)))[::-1]
-    for r, yy in zip(rows, yb):
+    for r, yy in zip(rows, yb, strict=False):
         b.plot([float(r["rho_so_tamanho"]), float(r["rho_contagens"])], [yy, yy], "-", color=INK2, lw=1, alpha=0.5)
     c1 = b.plot([float(r["rho_contagens"]) for r in rows], yb, "o", mfc="white", mec=PALETA["estat"], mew=1.8, ms=7.5, ls="", label="só contagens")[0]
     c2 = b.plot([float(r["rho_so_tamanho"]) for r in rows], yb, "x", color=PALETA["ref"], ms=7, mew=2, ls="", label="só pelo tamanho do estado")[0]
@@ -1009,7 +1009,7 @@ def residuos(ufs, anos, v) -> np.ndarray:
     """Residuo de v depois de efeitos fixos de UF e de ano (minimos quadrados com dummies)."""
     cu, ca = sorted(set(ufs)), sorted(set(anos))
     X = np.zeros((len(v), len(cu) + len(ca) - 1))
-    for i, (u, a_) in enumerate(zip(ufs, anos)):
+    for i, (u, a_) in enumerate(zip(ufs, anos, strict=False)):
         X[i, cu.index(u)] = 1
         if ca.index(a_) > 0:
             X[i, len(cu) + ca.index(a_) - 1] = 1
@@ -1065,7 +1065,7 @@ def figura17() -> None:
     fig.subplots_adjust(left=0.3, right=0.98, top=0.93, bottom=0.2)
     y = list(range(len(linhas)))[::-1]
     bars = ax.barh(y, [n / 1000 for _, n, _, _ in linhas], height=0.58, color=[c for *_, c in linhas])
-    for (rot, n, mde, c), yy in zip(linhas, y):
+    for (_rot, n, mde, _c), yy in zip(linhas, y, strict=False):
         ax.text(n / 1000 + 6, yy + 0.08, f"{miles(n)} adultos", va="bottom", fontsize=MIN_PT + 0.5, color=INK, fontweight="bold")
         # o cálculo só procura aumento relativo, com 80% de poder (AST-06)
         ax.text(n / 1000 + 6, yy - 0.04, f"80% de poder para aumento de {br(100 * mde, 1)}% ou mais", va="top", fontsize=MIN_PT, color=INK2)
@@ -1099,7 +1099,7 @@ def figura18() -> None:
     ign = [float(r["pct_m_ign"]) for r in rs]
     na = [float(r["pct_m_na"]) for r in rs]
     lgbt = [float(r["pct_m_lgbt"]) for r in rs]
-    outros = [100 - i - n - l for i, n, l in zip(ign, na, lgbt)]
+    outros = [100 - i - n - l for i, n, l in zip(ign, na, lgbt, strict=False)]
     fig = plt.figure(figsize=(7.2, 4.7))
     gs = fig.add_gridspec(2, 1, height_ratios=[1.6, 1], hspace=0.62, left=0.1, right=0.78, top=0.93, bottom=0.1)
     a, b = fig.add_subplot(gs[0]), fig.add_subplot(gs[1])
@@ -1120,7 +1120,7 @@ def figura18() -> None:
     a.text(anos[-1], ign[-1] / 2, f"{br(ign[-1], 0)}%", color="white", fontsize=MIN_PT, fontweight="bold", va="center", ha="center")
     seta(a, "quase um terço sem motivo", (anos[5], ign[5] + 0.5), (anos[3] - 0.4, 64), va="center", ha="left")
     ln, = b.plot(anos, lgbt, "-s", color=PALETA["estat"], lw=2, ms=5)
-    for an, v in zip(anos, lgbt):
+    for an, v in zip(anos, lgbt, strict=False):
         b.annotate(br(v, 2), (an, v), xytext=(0, 7), textcoords="offset points", ha="center", fontsize=MIN_PT - 0.5 + 0.5, color=INK)
     b.set_ylim(0, 0.8), b.set_xticks(anos)
     b.tick_params(labelsize=MIN_PT)
@@ -1228,7 +1228,7 @@ def figura20() -> None:
         linhas.append((t, "placebo", d1[t]["placebo_pct"], d1[t]["placebo_pct_lo"], d1[t]["placebo_pct_hi"]))
     y = list(range(len(linhas)))[::-1]
     pts, ics, rotulos = [], [], []
-    for (t, tipo, v, lo, hi), yy in zip(linhas, y):
+    for (t, tipo, v, lo, hi), yy in zip(linhas, y, strict=False):
         if tipo == "troca":
             eb = b.errorbar([v], [yy], xerr=[[v - lo], [hi - v]], fmt="s", ms=7, color=PALETA["estat"], ecolor=PALETA["estat"], elinewidth=2.2, capsize=3)
         else:
@@ -1294,7 +1294,7 @@ def figura21() -> None:
     fig, ax = plt.subplots(figsize=(7.2, 7.0))
     fig.subplots_adjust(left=0.37, right=0.74, top=0.96, bottom=0.07)
     pts, ics, mdes = [], [], []
-    for (an, g), yy in zip(ordem, ys):
+    for (an, g), yy in zip(ordem, ys, strict=False):
         r = por[(an, g)]
         b_, K = float(r["b"]), float(r["K"])
         v, lo, hi = 100 * (math.exp(b_ * K) - 1), float(r["ef_lo"]), float(r["ef_hi"])
@@ -1384,7 +1384,7 @@ def figura22() -> None:
         cab = (GOV_CURTO[g], por[(g, "agressao")]["ano_base"], por[(g, "agressao")]["ano_fim"], g)
         linhas.append(("cab", cab, yy + 0.65))
         for kind in ("agressao", "agressao+indet", "pre"):
-            linhas.append((kind, g, yy)), 
+            linhas.append((kind, g, yy)),
             yy -= 1
     pts, ics, tip, gvs = [], [], [], []
     for kind, g, y0 in linhas:
@@ -1454,7 +1454,7 @@ def figura23() -> None:
     def painel(ax, itens, grupo, destaque_ref=True):
         n = len(itens)
         ys = [-(i * 1.0) for i in range(n)]
-        for (dirc, rot), yy in zip(itens, ys):
+        for (dirc, _rot), yy in zip(itens, ys, strict=False):
             r = res[("P_todas_67", dirc, grupo)]
             lo, hi = float(r["ref_mediana_p2_5"]), float(r["ref_mediana_p97_5"])
             band = ax.barh(yy, hi - lo, left=lo, height=0.86, color=PALETA["excl"], zorder=0)[0]
@@ -1477,7 +1477,7 @@ def figura23() -> None:
     a.set_title("(a) Cada ponto é uma troca de governador", loc="left", fontsize=9.5, fontweight="bold", color=INK, x=-0.42)
     a.text(1.03, 1.0, "troca por troca", transform=a.transAxes, fontsize=MIN_PT + 0.5, fontweight="bold", color=INK, va="bottom")
     a.set_xlabel("Variação da taxa do estado menos a do Brasil, 3 anos antes → 3 anos depois, %", fontsize=MIN_PT)
-    for k, (grupo, rot) in enumerate((("total", "Só agressão"), ("total_agr_indet", "Agressão + causa indeterminada"))):
+    for k, (grupo, _rot) in enumerate((("total", "Só agressão"), ("total_agr_indet", "Agressão + causa indeterminada"))):
         yy = -k
         r = res[("P_todas_67", "todas", grupo)]
         lo, hi = float(r["ref_mediana_p2_5"]), float(r["ref_mediana_p97_5"])
@@ -1533,7 +1533,7 @@ def figura25() -> None:
     fig = plt.figure(figsize=(W, H))
     tx = fig.add_axes([0, 0, 1, 1]); tx.set_xlim(0, W), tx.set_ylim(H, 0), tx.axis("off")
     xc = [0.05, 1.3, 2.8]
-    for x, t in zip(xc, ("Estudo", "População e país", "Causa e medida")):
+    for x, t in zip(xc, ("Estudo", "População e país", "Causa e medida"), strict=False):
         tx.text(x, 0.08, t, ha="left", va="center", fontsize=MIN_PT + 0.5, fontweight="bold", color=INK)
     tx.text(4.9, 0.08, "Resultado (escala própria em cada linha)", ha="left", va="center", fontsize=MIN_PT + 0.5, fontweight="bold", color=INK)
     linhas = [
@@ -1567,7 +1567,7 @@ def figura25() -> None:
         if nome == "ONS 2026":
             ks = [("ons26_lgb", "LGB+"), ("ons26_gl", "gays e lésbicas"), ("ons26_bi", "bissexuais"), ("ons26_gayh", "homens gays")]
             vals = []
-            for k, (id_, rot) in enumerate(ks):
+            for k, (id_, _rot) in enumerate(ks):
                 yy = len(ks) - 1 - k
                 eb = ax.errorbar([fl(id_)], [yy], xerr=[[fl(id_) - fl(id_, "lo")], [fl(id_, "hi") - fl(id_)]], fmt="s", ms=5, color=PALETA["estat"], ecolor=PALETA["estat"], elinewidth=1.8, capsize=2)
                 vals.append((float(eb.lines[0].get_xdata()[0]), erros_de(eb)[0]))
@@ -1591,7 +1591,7 @@ def figura25() -> None:
         elif nome == "Erlangsen 2023":
             vals = []
             ids = (("erl23_todas", "todas as causas"), ("erl23_sui", "suicídio"))
-            for k, (id_, rot) in enumerate(ids):
+            for k, (id_, _rot) in enumerate(ids):
                 yy = 1 - k
                 eb = ax.errorbar([fl(id_)], [yy], xerr=[[fl(id_) - fl(id_, "lo")], [fl(id_, "hi") - fl(id_)]], fmt="s", ms=5.5, color=PALETA["estat"], ecolor=PALETA["estat"], elinewidth=1.8, capsize=2)
                 vals.append((float(eb.lines[0].get_xdata()[0]), erros_de(eb)[0]))
@@ -1659,10 +1659,10 @@ def figura26() -> None:
               f"{n3 - n4} com morte violenta, mas sem a identificação expressa como LGBT+ na fonte", ""]
     y = list(range(5))[::-1]
     bars = a.barh(y, [e[0] for e in etapas], height=0.62, left=[-e[0] / 2 for e in etapas], color=[PALETA["estat"] if i in (0, 4) else PALETA["estat_cl"] for i in range(5)])
-    for (n, rot), yy in zip(etapas, y):
+    for (n, rot), yy in zip(etapas, y, strict=False):
         a.text(0, yy, f"{n}", ha="center", va="center", fontsize=11, fontweight="bold", color="white" if n in (n0, n4) else INK)
         a.text(-149, yy, "\n".join(textwrap.wrap(rot, 20)), ha="left", va="center", fontsize=MIN_PT, color=INK, clip_on=False, transform=a.transData)
-    for yy, s_ in zip(y, saidas):
+    for yy, s_ in zip(y, saidas, strict=False):
         if s_:
             a.text(86, yy - 0.5, "\n".join(textwrap.wrap(s_, 42)), ha="left", va="center", fontsize=MIN_PT, color=INK2, clip_on=False)
     a.set_xlim(-150, 235), a.set_ylim(-0.6, 4.6), a.axis("off")
@@ -1670,7 +1670,7 @@ def figura26() -> None:
     ordem = [("U", "motivo desconhecido ou não reportado"), ("C", "conflito interpessoal"), ("R", "roubo ou latrocínio"), ("P", "passional"), ("S", "suicídio"), ("V", "LGBTfobia atribuída na própria fonte")]
     yb = list(range(len(ordem)))[::-1]
     bb = b.barh(yb, [mot[k] for k, _ in ordem], height=0.62, color=[PALETA["estat"] if k in ("U", "V") else PALETA["estat_cl"] for k, _ in ordem])
-    for (k, rot), yy in zip(ordem, yb):
+    for (k, rot), yy in zip(ordem, yb, strict=False):
         b.text(mot[k] + 1, yy, f"{mot[k]}  ({br(100 * mot[k] / n3)}%)", va="center", fontsize=MIN_PT, color=INK, fontweight="bold" if k in ("U", "V") else "normal")
     b.set_yticks(yb, [r for _, r in ordem], fontsize=MIN_PT)
     b.set_xlim(0, 55), b.tick_params(axis="x", labelsize=MIN_PT)
@@ -1678,7 +1678,7 @@ def figura26() -> None:
     # r35: sem grade vertical (a de 40 cortava "36  (48,6%)" e encostava nos rotulos "(17,6%)")
     b.set_title("(b) O motivo que a própria fonte registra", loc="left", fontsize=9.5, fontweight="bold", color=INK, x=-1.2)
     a.text(-149, 4.95, "(a) De 160 casos sorteados a 50 com todos os critérios", fontsize=9.5, fontweight="bold", color=INK, va="bottom")
-    VALORES["fig26"]["motivos"] = {k: float(p.get_width()) for (k, _), p in zip(ordem, bb)}
+    VALORES["fig26"]["motivos"] = {k: float(p.get_width()) for (k, _), p in zip(ordem, bb, strict=False)}
     moldura(fig, f"Dos {n0} casos sorteados da lista do GGB de 2019, {n4} ({br(100 * n4 / n0, 1)}%) puderam ser verificados nos critérios do paper; LGBTfobia aparece como motivo em só {mot['V']} das {n3} mortes violentas",
             "Lista de casos do relatório de 2019 do GGB, amostra aleatória de 160: em cada etapa, quantos casos continuam a poder ser conferidos",
             "Em (a), cada barra é quantos casos passaram por uma etapa de conferência; a que sobra à direita explica o que saiu: casos sem matéria recuperada ou fora do critério são casos que não deu para verificar, nunca casos considerados falsos. "
@@ -1719,7 +1719,7 @@ def figura27() -> None:
             ax.axvline(rr_, color=GRADE, lw=1.2, zorder=0)
         ax.set_xlim(0.06, 8), ax.set_ylim(1.5, 450)
         ax.set_xticks([0.1, 0.25, 0.5, 1, 2.82, 3.84], [br(0.1), br(0.25, 2), br(0.5), "1", br(2.82, 2), br(3.84, 2)], fontsize=MIN_PT)
-        for lab, ha_ in zip(ax.get_xticklabels(), ("center",) * 4 + ("right", "left")):
+        for lab, ha_ in zip(ax.get_xticklabels(), ("center",) * 4 + ("right", "left"), strict=False):
             lab.set_ha(ha_)
         ax.set_yticks([2, 5, 10, 20, 50, 100, 200, 400], ["2", "5", "10", "20", "50", "100", "200", "400"], fontsize=MIN_PT)
         ax.set_xlabel("RR hipotético (risco dos LGB+ ÷ pares)", fontsize=MIN_PT)
@@ -1796,11 +1796,11 @@ def figura28() -> None:
     cores = [cor_u[d[x]["unidade"]] for x in anos]
     barras = b.bar([xm[x] for x in anos], [v / 1000 for v in alt], width=0.72, color=[PALETA["estat_cl"] if d[x]["unidade"] == "denuncias" else PALETA["excl"] for x in anos],
                    edgecolor=cores, linewidth=1.6)
-    for p_, x in zip(barras, anos):
+    for p_, x in zip(barras, anos, strict=False):
         if x == 2026:
             p_.set_hatch("///"), p_.set_edgecolor(PALETA["estat"])
     pcts = []
-    for x, p_ in zip(anos, barras):
+    for x, p_ in zip(anos, barras, strict=False):
         pc = 100 * d[x]["lgbt"] / d[x]["canal"]
         pcts.append(pc)
         b.text(p_.get_x() + p_.get_width() / 2, p_.get_height() + 12, f"{br(pc)}%", ha="center", fontsize=MIN_PT, color=INK, fontweight="bold")
@@ -1881,7 +1881,7 @@ def T(texto_pt: str) -> str:
     pedacos = alvo.split("{}")
     if len(pedacos) - 1 != len(params):
         raise SystemExit(f"[ERRO] T(): a entrada EN de {modelo!r} tem {len(pedacos) - 1} lacunas e o texto tem {len(params)} numeros")
-    saida = pedacos[0] + "".join(p_ + q for p_, q in zip(params, pedacos[1:]))
+    saida = pedacos[0] + "".join(p_ + q for p_, q in zip(params, pedacos[1:], strict=False))
     _SAIDAS.add(saida)
     return saida
 

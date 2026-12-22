@@ -49,7 +49,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[2])  # raiz configurável
-import os, collections, csv, sys
+import os, collections, csv
 from dbfread import DBF
 SRC=(REPO_ROOT + "/sources/public/p2-sinan-microdados"); OUT=os.path.dirname(os.path.abspath(__file__))
 UF={'11':'RO','12':'AC','13':'AM','14':'RR','15':'PA','16':'AP','17':'TO','21':'MA','22':'PI','23':'CE','24':'RN','25':'PB','26':'PE','27':'AL','28':'SE','29':'BA','31':'MG','32':'ES','33':'RJ','35':'SP','41':'PR','42':'SC','43':'RS','50':'MS','51':'MT','52':'GO','53':'DF'}
@@ -73,7 +73,7 @@ for y in ('2023','2024'):
             for c in REL:
                 if str(r.get(c) or '').strip()=='1': ctx[(y,sx,c)]+=1
 def dump(name, cnt, cats):
-    keys=sorted({k[0] for k in cnt}); 
+    keys=sorted({k[0] for k in cnt})
     with open(f"{OUT}/{name}.csv","w",newline="") as f:
         w=csv.writer(f); w.writerow(['ano','uf','total']+cats+['pct_'+c for c in cats])
         for (y,uf) in keys:

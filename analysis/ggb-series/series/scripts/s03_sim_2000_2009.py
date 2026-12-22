@@ -47,7 +47,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[4])  # raiz configurável
-import csv, collections, hashlib, os, subprocess, sys
+import csv, collections, hashlib, os, subprocess
 import pyreaddbc
 from dbfread import DBF
 RAW = (REPO_ROOT + "/sources/public/p3-ggb/_raw/sim_pre2010")

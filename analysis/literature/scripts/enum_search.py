@@ -40,7 +40,7 @@ Carlos Ulisses Flores (Codex Hash Research Laboratory),
 ORCID https://orcid.org/0000-0002-6034-7765.
 Repository: https://github.com/ulissesflores/lgbt-indicador-violencia
 """
-import json, urllib.request, urllib.parse, sys, datetime, time
+import json, urllib.request, urllib.parse, datetime, time
 UA={"User-Agent":"F8-literatura/1.0 (mailto:seu-email@exemplo.org)"}
 Q=[
  # Brasil 2016-2024: causal / ciclo eleitoral / política federal
@@ -83,7 +83,7 @@ out=[]
 for qid,q,lang in Q:
     row={"id":qid,"q":q,"lang":lang,"ts":datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     row["openalex"]=None
-    for tent in range(6):
+    for _tent in range(6):
         try:
             u="https://api.openalex.org/works?"+urllib.parse.urlencode({"search":q,"per-page":1,"mailto":"seu-email@exemplo.org"})
             row["openalex"]=json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40))["meta"]["count"]; break

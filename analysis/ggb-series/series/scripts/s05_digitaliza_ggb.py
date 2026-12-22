@@ -58,13 +58,13 @@ leg = max(pts, key=lambda p: p[1]); pts.remove(leg); pts.sort()  # remove marcad
 assert len(pts) == 31, len(pts)
 cal = {2010:260,2011:266,2012:338,2013:314,2014:329,2015:319,2016:343,2017:445,2018:420,2019:329,2020:237}
 xs = [pts[y-1990][1] for y in cal]; vs = list(cal.values()); n = len(xs); mx, mv = sum(xs)/n, sum(vs)/n
-k = sum((x-mx)*(v-mv) for x, v in zip(xs, vs)) / sum((x-mx)**2 for x in xs); b = mv - k*mx
-maxres = max(abs(v-(k*x+b)) for x, v in zip(xs, vs))
+k = sum((x-mx)*(v-mv) for x, v in zip(xs, vs, strict=False)) / sum((x-mx)**2 for x in xs); b = mv - k*mx
+maxres = max(abs(v-(k*x+b)) for x, v in zip(xs, vs, strict=False))
 tab = {2000:130,2001:132,2002:126,2003:125,2004:158,2005:135,2006:112,2007:142,2008:187,2009:199}
 with open(OUT, "w", newline="") as f:
     w = csv.writer(f); w.writerow(["ano", "valor_digitalizado", "valor_tabela_ggb2019", "diferenca", "erro_calibracao_max", "sha256_pdf"])
     sha = hashlib.sha256(open(PDF, "rb").read()).hexdigest()
-    for i, (x, y) in enumerate(pts):
+    for i, (_x, y) in enumerate(pts):
         a = 1990 + i; v = round(k*y + b); t = tab.get(a, "")
         w.writerow([a, v, t, (v - t) if t != "" else "", round(maxres, 2), sha])
 print("residuo max (anos de calibracao):", round(maxres, 2))

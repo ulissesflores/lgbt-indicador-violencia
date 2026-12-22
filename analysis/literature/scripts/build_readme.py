@@ -36,7 +36,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[3])  # raiz configurável
-import sys, os, hashlib, datetime
+import sys, os, hashlib
 sys.path.insert(0, os.path.dirname(__file__))
 import rows
 BASE = (REPO_ROOT + "/")
