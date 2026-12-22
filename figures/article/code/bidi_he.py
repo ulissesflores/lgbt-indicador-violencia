@@ -103,11 +103,11 @@ def ordem_visual(s: str) -> str:
 
     formulas = _FORMULA.findall(s)
     guarda = [chr(0xE000 + i) for i in range(len(formulas))]   # uso privado: classe L, um caractere por formula
-    for f, g in zip(formulas, guarda):
+    for f, g in zip(formulas, guarda, strict=False):
         s = s.replace(f, g, 1)
     s = _parenteses_n0(ltr_numeros(s))
     v = get_display(s, base_dir="R").replace(LRM, "")
-    for f, g in zip(formulas, guarda):
+    for f, g in zip(formulas, guarda, strict=False):
         v = v.replace(g, f)
     return v
 
@@ -124,7 +124,7 @@ def colunas_rtl(handles: list, labels: list, ncols: int) -> tuple:
     cols, i = [], 0
     for t in tamanhos:
         vazio = [(Rectangle((0, 0), 0, 0, visible=False), "")] * (cheia - t)
-        cols.append(list(zip(handles[i:i + t], labels[i:i + t])) + vazio)
+        cols.append(list(zip(handles[i:i + t], labels[i:i + t], strict=False)) + vazio)
         i += t
     pares = [p for c in reversed(cols) for p in c]
     return [h for h, _ in pares], [rotulo for _, rotulo in pares]
@@ -168,13 +168,13 @@ def espelhar_paineis(fig) -> None:
         return   # quadro unico com eixos embutidos (fig25): fica como esta
     r = fig.canvas.get_renderer()
     for linha in _linhas_de_paineis(axs):
-        if any(b.get_position().x0 < a.get_position().x1 for a, b in zip(linha, linha[1:])):
+        if any(b.get_position().x0 < a.get_position().x1 for a, b in zip(linha, linha[1:], strict=False)):
             continue   # paineis que se sobrepoem na horizontal nao sao lado a lado
         if all(b in linha[0].get_shared_y_axes().get_siblings(linha[0]) for b in linha):
             # eixo y compartilhado: troca as caixas na ordem inversa e passa numeros e titulo do eixo para a esquerda
             caixas = [a.get_position() for a in linha]
             rotulo = (linha[0].get_ylabel(), linha[0].yaxis.label.get_fontsize())
-            for a, c in zip(reversed(linha), caixas):
+            for a, c in zip(reversed(linha), caixas, strict=False):
                 a.set_position(c)
             for k, a in enumerate(reversed(linha)):
                 a.tick_params(axis="y", labelleft=k == 0)
@@ -185,10 +185,10 @@ def espelhar_paineis(fig) -> None:
         letras = [t for t in list(fig.texts) + [t for a in linha for t in a.texts]
                   if len(t.get_text().strip()) == 1 and _HEB.fullmatch(t.get_text().strip())]
         extensoes = [t.get_window_extent(r).transformed(fig.transFigure.inverted()) for t in letras]
-        for a, c in zip(linha, caixas):
+        for a, c in zip(linha, caixas, strict=False):
             p = a.get_position()
             a.set_position([p.x0 + (esq + dir_ - c.x1) - c.x0, p.y0, p.width, p.height])
-        for t, e in zip(letras, extensoes):   # letra de painel: a borda esquerda refletida vira o canto direito
+        for t, e in zip(letras, extensoes, strict=False):   # letra de painel: a borda esquerda refletida vira o canto direito
             if not (min(c.y0 for c in caixas) - 0.1 <= e.y0 and e.y1 <= max(c.y1 for c in caixas) + 0.1):
                 continue
             t.set_transform(fig.transFigure)

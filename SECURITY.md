@@ -18,8 +18,10 @@ credentials. The realistic risks are of two kinds, and both are in scope.
 
 ## How to report
 
-**Do not open a public issue for a privacy report.** Use the contact form at https://ulissesflores.com, which
-reaches the author privately.
+**Do not open a public issue for a privacy report.** Use the private vulnerability report of this repository:
+https://github.com/ulissesflores/lgbt-indicador-violencia/security/advisories/new (GitHub: Security tab, "Report a
+vulnerability"). Only the maintainer can read it. If you have no GitHub account, use the contact form at
+https://ulissesflores.com, which reaches the author privately.
 
 Say which file and line, what it exposes or breaks, and how you found it. Integrity and code reports with no personal
 data may be public issues.

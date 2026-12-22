@@ -28,6 +28,7 @@ e-mail address in a public file would expose data without a need.
    place, the claim and the evidence of a number that does not match; blank issues are off. The pull-request template lists
    this repository's own checks and the rule about files covered by the seal.
 5. The seal covers every distributed file, so these files give `main` a new seal (the previous seal of `main` covered 771 files and began with `a2af3c84`). The article keeps printing the seal of version 1.3.0, which stays in the signed tag and in `timestamps/seal-v1.3.0.json` (ADR 0008); `python3 -I make_provenance.py --verify` on `main` checks the current seal.
+6. The conduct texts were corrected after publication (a stray word before the report form in three languages, and the report title now written the same way in all five); this changed the files under the seal again, so `main` has a newer seal than the one `main` carried when this record was written (`237f00b5`, 785 files).
 
 ## Alternatives considered
 

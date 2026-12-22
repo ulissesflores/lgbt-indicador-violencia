@@ -44,7 +44,7 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[3])  # raiz configurável
-import csv, json
+import csv
 from pathlib import Path
 F3 = Path((REPO_ROOT + "/analysis/ggb-audit/dados"))
 # ano: (total, homicidio_publicado, suicidio, latrocinio, outras, homicidio_estrito, nota)
@@ -58,7 +58,7 @@ S = {2017: (445, 387, 58, None, None, None, "sem detalhamento de latrocinio"),
      2024: (291, 273, 18, None, None, None, "273 'homicidios' sem separar latrocinio/outras"),
      2025: (257, 237, 20, 17, 16, 204, "destaque diz 237 homicidios; corpo: 204 H + 17 L + 16 outras + 20 S")}
 rows = []
-for a, (t, hp, s, l, o, hs, nota) in S.items():
+for a, (t, _hp, s, _l, _o, hs, nota) in S.items():
     B = t - s if s is not None else None
     rows.append(dict(ano=a, A_manchete=t, B_sem_suicidio=B, C_homicidio_estrito=hs, razao_B_A=round(B/t, 3) if B else "", razao_C_A=round(hs/t, 3) if hs else "", suicidio_pct_A=round(100*s/t, 1) if s is not None else "", nota=nota))
 with (F3/"sensibilidade_manchete.csv").open("w", newline="") as f:

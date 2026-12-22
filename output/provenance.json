@@ -1,6 +1,6 @@
 {
- "chain_hash": "7befd4a9b6f76d6f160a68b7f7340f564028075db40d3e0fdd5e40d382b1fa7c",
- "n_arquivos": 785,
+ "chain_hash": "729f771835f79a42ef0650ff0a8fcc78248f06d5ecd74972a89bf24f47cba3d6",
+ "n_arquivos": 786,
  "arquivos": [
   {
    "arquivo": ".github/ISSUE_TEMPLATE/bug_report.yml",
@@ -32,7 +32,7 @@
   },
   {
    "arquivo": ".github/workflows/verify.yml",
-   "sha256": "1db84b135c6eee85d67bfc12cf7f606108dd0557eb00d79056e43f4e10d53389"
+   "sha256": "a6afda4d1f3ca3d0139c8e8cc404ce7fc448785677cc94c529fabd3c63a9b339"
   },
   {
    "arquivo": ".gitignore",
@@ -52,7 +52,7 @@
   },
   {
    "arquivo": "CODE_OF_CONDUCT.md",
-   "sha256": "8f45138026f84186e8d7085bc7fa6eea0b700bd8d3b82f9fb7c780a59f469923"
+   "sha256": "5c2cdb369638e9bbc29f8a3faa4a07042da3a3ea4f2d74149fc2d03ccd5594b7"
   },
   {
    "arquivo": "CONTRIBUTING.md",
@@ -92,23 +92,23 @@
   },
   {
    "arquivo": "README.es.md",
-   "sha256": "97eefad368fa69d97c20c632834f2521cbca682fb9ba8891fc1a1db1d5fd159e"
+   "sha256": "c6f094c6ca9485f93cfc41aefbabbf2fa771c168750d040aa545a4202244d72a"
   },
   {
    "arquivo": "README.he.md",
-   "sha256": "8a834de4b8833621a7cb84ff87a3b1d8ecf9624dbf97fa5836372a2f803d8725"
+   "sha256": "e7069b573ffa626e7636763999d32c56436edf794d42905aed78a0acdf187fdf"
   },
   {
    "arquivo": "README.it.md",
-   "sha256": "77d2294ecf982a8ec9840b27a60b4b1edc97d5575c25ec63e58df5f480cac967"
+   "sha256": "577b9dbf5254eeac6d7aa2eb4fa03ed181cea285f21f3325c1c67fa5f3b2b082"
   },
   {
    "arquivo": "README.md",
-   "sha256": "b8ccbdbe78f74a77275ae05a412152e7912cf7cf6d96163f66442bc82d53c7fc"
+   "sha256": "9bafbbdcfc4947399d596f5e0b026909b345a2654b27ddcb575b51a58758e128"
   },
   {
    "arquivo": "README.pt-BR.md",
-   "sha256": "e59aa3cd81b6cab52c33365c080f701ee5948c7d7b5545d5787b79679df28f90"
+   "sha256": "6602b5cd16b45bd4a27797d83ca5ab737a260244a28d08d55c9533e174a72489"
   },
   {
    "arquivo": "REPRODUCIBILITY.md",
@@ -120,7 +120,7 @@
   },
   {
    "arquivo": "SECURITY.md",
-   "sha256": "9dcfe862d88c74ed6c862bdbfd2c6a18eff4de638304f2d4acb9baa5eaf7b751"
+   "sha256": "ae6801880100c378469951a66c11a2fb143c5d421388978de0971b89b58b2ecd"
   },
   {
    "arquivo": "analysis/article-numbers/README.md",
@@ -340,7 +340,7 @@
   },
   {
    "arquivo": "analysis/discourse/midia/scripts/camara_recupera.py",
-   "sha256": "e153efa9fd30606f5d4c51ee93233275797f0ff9f85a608c3e87e1ae4bdc0bcf"
+   "sha256": "63d26b6385671c0fce181eda6953b010ee5fa54334bfd0e239b71902a11337ea"
   },
   {
    "arquivo": "analysis/discourse/midia/scripts/camara_recupera_mes.py",
@@ -368,7 +368,7 @@
   },
   {
    "arquivo": "analysis/discourse/midia/scripts/gdelt_cliente.py",
-   "sha256": "46dc61cad2a56bf9fa4d00e66c9aeebf7ac0f97834a7f9496f780efb6ecfae6f"
+   "sha256": "cc046d6ff7c9bd7064c0d8f3d0eb2065a0faab56c08cf28407c9126684e1fbe3"
   },
   {
    "arquivo": "analysis/discourse/midia/scripts/gdelt_rodar.py",
@@ -380,7 +380,7 @@
   },
   {
    "arquivo": "analysis/discourse/midia/scripts/gn_rss.py",
-   "sha256": "7160bc54148f89a77beecc4a46ee65bbd873eb19839ee545b09ce70b8864e417"
+   "sha256": "c3e3956096307602101cb997c2841fa9178098a20d898f1e54266a6edb90b53f"
   },
   {
    "arquivo": "analysis/discourse/midia/scripts/mostra.py",
@@ -392,11 +392,11 @@
   },
   {
    "arquivo": "analysis/discourse/midia/scripts/openalex_contar.py",
-   "sha256": "b1d8fcba34c766b2d7ded897202270e7aa9b8dd2aef8ed2b39193b45d722b7d9"
+   "sha256": "47ac111ea9a9457e62dc1f580b9da5e7b5b3873f2c73fb86973291408d795d54"
   },
   {
    "arquivo": "analysis/discourse/midia/scripts/resumo_tabelas.py",
-   "sha256": "24ccc0cf5f2224cf2fe8c8017de14f12c60433c6be3bc69a07c38e564203c0ad"
+   "sha256": "3e62ad372b7c97d270d818b5027273071eb06d7160280aeff9f2699bed777be4"
   },
   {
    "arquivo": "analysis/discourse/midia/scripts/senado_baixar.py",
@@ -552,7 +552,7 @@
   },
   {
    "arquivo": "analysis/ggb-audit/scripts/s02b_wayback_retry.py",
-   "sha256": "cc4f8700b7eb9b6eee2fc7b4964602e061a104ead8daa94d8441eb6199ef1743"
+   "sha256": "60ea847eec70648001de316058e181d7ce1c571d074004f2057a1b8a196de183"
   },
   {
    "arquivo": "analysis/ggb-audit/scripts/s03_sorteio.py",
@@ -560,7 +560,7 @@
   },
   {
    "arquivo": "analysis/ggb-audit/scripts/s04_extrair_texto.py",
-   "sha256": "8b87784dd218d46f40d46246a73fd1fd13bb3678495405f14ee4ae525190f1b9"
+   "sha256": "bcdea6e112bb01d80290ea76b20066b2f698c9dbd0486e735dddba6042f74bf2"
   },
   {
    "arquivo": "analysis/ggb-audit/scripts/s05_visualiza_lote.py",
@@ -596,7 +596,7 @@
   },
   {
    "arquivo": "analysis/ggb-audit/scripts/s13_sensibilidade_manchete.py",
-   "sha256": "245db9e6cfe28b5ddbc2e727d1dd54286386d2da4944f402a951acc8c16c71f4"
+   "sha256": "6dae7232e89fb5e37f97f96d77812c1263643b2286f30bef1d983bd262dc20ae"
   },
   {
    "arquivo": "analysis/ggb-audit/scripts/s14_leak_check.py",
@@ -708,7 +708,7 @@
   },
   {
    "arquivo": "analysis/ggb-series/series/scripts/s03_sim_2000_2009.py",
-   "sha256": "47d6a3adab77991f811095cdeacf2afbf1282f36677ff1dbe807474433022f50"
+   "sha256": "544a37f4b05dbcfd48717646eb1fe27b6a42de757273410ff36594281c8477fe"
   },
   {
    "arquivo": "analysis/ggb-series/series/scripts/s04_painel.py",
@@ -716,7 +716,7 @@
   },
   {
    "arquivo": "analysis/ggb-series/series/scripts/s05_digitaliza_ggb.py",
-   "sha256": "c246d16660de4d724a79fe2ca82ef12e4ca38dec29475c28ec9bb4142a4d2993"
+   "sha256": "c35687e38675d85a9c5b28d16e9699c5adbf24c394d61c837f6adc67c8cefeb1"
   },
   {
    "arquivo": "analysis/ggb-series/series/scripts/s06_analises.py",
@@ -772,7 +772,7 @@
   },
   {
    "arquivo": "analysis/ideology/scripts/build_ideologia.py",
-   "sha256": "2da725f61b745a03c060fb8b3cae9f02ca17355f4df1a51244423f72f6815fce"
+   "sha256": "33c7722dd2329f210f323914fdae49583242eeae648246f79f756540dc99aac4"
   },
   {
    "arquivo": "analysis/ideology/scripts/gerar_mapeamento_md.py",
@@ -796,7 +796,7 @@
   },
   {
    "arquivo": "analysis/literature/scripts/build_readme.py",
-   "sha256": "05068fbbc8f65c65eff90fae5da07db697f4ee7203a7306e8af5c170de2740d0"
+   "sha256": "e03e1247099f5254abe79561c85808ad3c8191ad9307772300dfaec848706034"
   },
   {
    "arquivo": "analysis/literature/scripts/check_quotes.py",
@@ -808,7 +808,7 @@
   },
   {
    "arquivo": "analysis/literature/scripts/enum_search.py",
-   "sha256": "799c2cb8db8fcc09c09d4bce52c043fa433419bace0c722700263d0fdb55ef8f"
+   "sha256": "f85a3da7256aaffe6f409b1abe350d05e92d7c583b810dbadf2d1e95bbe7673b"
   },
   {
    "arquivo": "analysis/literature/scripts/readme_bottom.md",
@@ -1524,7 +1524,7 @@
   },
   {
    "arquivo": "data/concordancia/concordancia_sinan_anuario.py",
-   "sha256": "906091cc4f80ceb0c31136e41a72c595fd909dc07f602551e55e062ebb29db0b"
+   "sha256": "6a13e63ea0cfc1f6d3654d16bb44b8ef5767eba402ca7e869621dd1719492aef"
   },
   {
    "arquivo": "data/concordancia/concordancia_uf_ano.csv",
@@ -2124,7 +2124,7 @@
   },
   {
    "arquivo": "data/scripts/governadores_parse.py",
-   "sha256": "b53cb2cd916134493108ace15a77aa9b2d1ff7a09f0ab017d0ac2db054d8ea73"
+   "sha256": "46e318b1fc5edfdd9f34a2cfa2bdbbb030b65019847436e0ff941dc1d46b7bb5"
   },
   {
    "arquivo": "data/scripts/governadores_partido_tse.py",
@@ -2144,7 +2144,7 @@
   },
   {
    "arquivo": "data/scripts/tabnet_sim_uf.py",
-   "sha256": "5ea3d37ec83d1c5107e3c2cd430e05abae814ba296a257a81f8ffee6f15423b9"
+   "sha256": "8c506f6aeb361fa50dd1faf64b7c34d3f609099771ddafcc71743fcf051447a3"
   },
   {
    "arquivo": "data/sim/agrega_sim.log",
@@ -2208,7 +2208,7 @@
   },
   {
    "arquivo": "data/sinan/completude_sinan.py",
-   "sha256": "0dd6e80255376bd2e4cf2e492822433f3f3c386b56c4ae683b7e7bf1d45b676b"
+   "sha256": "75aa105d19dae5b6a157976a1418ac32c1adedd7cb8cc265fb29ffc318ff7f75"
   },
   {
    "arquivo": "data/sinan/contexto_por_sexo.csv",
@@ -2304,7 +2304,11 @@
   },
   {
    "arquivo": "docs/adr/0009-community-health-files-and-a-private-conduct-channel.md",
-   "sha256": "c2466ae5774cf30eb391e86bf355c16290999772a93b15cad13af288633dc55f"
+   "sha256": "deb3093305be3fdc7e6fddab03759d8a2214967aab08cb25a75923c4ec04c71c"
+  },
+  {
+   "arquivo": "docs/adr/0010-open-static-analysis-alerts-and-informational-lint.md",
+   "sha256": "709ae47b0d2cdc3e286d4f07241b2e08062d09e3215fad94d189596377ada895"
   },
   {
    "arquivo": "docs/adr/README.md",
@@ -2316,19 +2320,19 @@
   },
   {
    "arquivo": "docs/community/CODE_OF_CONDUCT.es.md",
-   "sha256": "219a6cd3558966593314af202df06845e9688bccaa70edade27e5fb0280eaccc"
+   "sha256": "61b914cf8e92b6c2df881256f4abb85b876881030362a8140f6899fd609d2474"
   },
   {
    "arquivo": "docs/community/CODE_OF_CONDUCT.he.md",
-   "sha256": "f36467e431ded02ace33662386b0bd75b10efc3d97f5c61d674d6b7a3939ccbd"
+   "sha256": "e1995994430798a3e7bf0b2ee5ee060c3eed7fbb761f67a7c09bfafe5546aa60"
   },
   {
    "arquivo": "docs/community/CODE_OF_CONDUCT.it.md",
-   "sha256": "c933aa5d40df96f9e4e9eec089642757b8cf18445ba7c0bc3d5f6c93eb954e1a"
+   "sha256": "15781289dfd1bfacf57897fc7668949ff7cf3d6ddaf47c8a0e63089223299604"
   },
   {
    "arquivo": "docs/community/CODE_OF_CONDUCT.pt-BR.md",
-   "sha256": "d7f0eb0fa565a12251ef97acf1e09eaa1d3b1b3ec5d702494b1aabc9191e1495"
+   "sha256": "14a8e78a7dbbb6c3ec2a17e8e3e1c2a1d8c271ad795e50449d5b341619b38ffe"
   },
   {
    "arquivo": "docs/community/CONTRIBUTING.es.md",
@@ -2384,15 +2388,15 @@
   },
   {
    "arquivo": "figures/article/code/bidi_he.py",
-   "sha256": "f9383077b7d20e86d70134388bdbcd59fdcd5f0cb064cd81e12e2aba238fafaa"
+   "sha256": "2a499efcbc540dcac9b58eabfe1e885aa0a5eba5709dacfb952513b3f387738b"
   },
   {
    "arquivo": "figures/article/code/make_figuras.py",
-   "sha256": "cda094276d266d6032991642188895238b9fb1d5f09e21e93e999432d8d74c8a"
+   "sha256": "ce7629b75bd13a7edf39ce7e9977b73842af23aa3e965626155604aa5de3e6b8"
   },
   {
    "arquivo": "figures/article/code/make_figuras_v05.py",
-   "sha256": "5feb08fa458da179da154ed7d02b622a3da6d829e788fd21708546c7671d6f7a"
+   "sha256": "a0c0cfa60a911f1676e7756ae01de265b122c9ccd27b2ae0813d01d0a42a4d3e"
   },
   {
    "arquivo": "figures/article/code/rotulos/es.json",
@@ -2920,7 +2924,7 @@
   },
   {
    "arquivo": "manifest/SHA256SUMS.txt",
-   "sha256": "fe945ec8b4b7982e984d259f979f6fe3acc864c2caff9b3bbf17a00af2d20ab0"
+   "sha256": "c355ba3f68d875e8eed75cdae8c57a4258bff8487739bb3be2e1bcf75f8eaa96"
   },
   {
    "arquivo": "paper_numbers.json",
@@ -3120,7 +3124,7 @@
   },
   {
    "arquivo": "tests/test_numeros_publicados.py",
-   "sha256": "c75e8b786376005ea8fa1ee91eecae3779b03e66ffbed892624d6eb8a0e8188a"
+   "sha256": "1fda5bea879912477c68874deea296c99a9ba1eb624159456401edf7cbf44818"
   },
   {
    "arquivo": "tests/test_numeros_v05.py",

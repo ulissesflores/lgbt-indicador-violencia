@@ -89,9 +89,10 @@ estudio.
 | Recalcular | Python 3.12+ y [`requirements.txt`](requirements.txt); minutos |
 | No distribuido | Nombres de víctimas, PDF y textos de noticias de terceros, microdatos oficiales en bruto (privacidad o licencia) |
 
-## Cómo verificarlo
+## Instalar, ejecutar y verificar
 
 ```bash
+python3 -m venv .venv && . .venv/bin/activate   # Python 3.12 or newer
 python3 -m pip install -r requirements.txt
 python3 -I make_provenance.py --verify     # SHA-256 of every distributed file and the chain hash
 python3 -I run_all.py --rapido             # integrity, tests and seal (seconds)

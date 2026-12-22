@@ -65,7 +65,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _util import R3, celulas, csv_rows, json_, linha_md, nums, perto, texto  # noqa: E402
+from _util import csv_rows, json_, perto, texto  # noqa: E402
 
 
 # ------------------------------------------------------------------ PNS 2019 (autorrelato, 12 meses)

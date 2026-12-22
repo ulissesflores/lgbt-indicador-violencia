@@ -111,7 +111,7 @@ def parse_prn(txt):
         if not m:
             continue
         vals = {}
-        for h, v in zip(header[1:], rec[1:]):
+        for h, v in zip(header[1:], rec[1:], strict=False):
             if h.isdigit():
                 v = v.strip()
                 vals[int(h)] = 0 if v == "-" else (int(v) if v.isdigit() else None)

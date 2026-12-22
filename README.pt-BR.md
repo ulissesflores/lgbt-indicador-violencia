@@ -86,9 +86,10 @@ próprio. Leitores de hebraico contam com a edição em inglês.
 | Recalcular | Python 3.12+ e [`requirements.txt`](requirements.txt); minutos |
 | Não distribuído | Nomes de vítimas, PDFs e textos de notícia de terceiros, microdados oficiais brutos (privacidade ou licença) |
 
-## Como verificar
+## Instalar, rodar e verificar
 
 ```bash
+python3 -m venv .venv && . .venv/bin/activate   # Python 3.12 or newer
 python3 -m pip install -r requirements.txt
 python3 -I make_provenance.py --verify     # SHA-256 of every distributed file and the chain hash
 python3 -I run_all.py --rapido             # integrity, tests and seal (seconds)

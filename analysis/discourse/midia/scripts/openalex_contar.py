@@ -53,7 +53,7 @@ UA = {"User-Agent": "pesquisa-lgbt-midia/1.0 (leitura publica)"}
 
 
 def get(u):
-    for t in range(5):
+    for _t in range(5):
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r:
                 return r.read()
@@ -83,7 +83,7 @@ if __name__ == "__main__":
         if novo:
             w.writerow(["familia", "universo", "ano", "n", "consulta", "data_acesso", "sha256"])
         gasto = 0
-        for id_, fam, rot, q in d.OA:
+        for id_, fam, _rot, q in d.OA:
             u = "https://api.openalex.org/works?" + urllib.parse.urlencode({"filter": filtro(q), "group_by": "publication_year", "per-page": "200"}, quote_via=urllib.parse.quote)
             body = get(u)
             h = hashlib.sha256(body).hexdigest()

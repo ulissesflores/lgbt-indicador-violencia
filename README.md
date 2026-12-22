@@ -85,9 +85,10 @@ with their own DOI. Hebrew readers are served by the English edition.
 | Recompute | Python 3.12+ and [`requirements.txt`](requirements.txt); minutes |
 | Not distributed | Victims' names, third-party PDFs and news texts, raw official microdata (privacy or licence) |
 
-## How to check it
+## Install, run and check it
 
 ```bash
+python3 -m venv .venv && . .venv/bin/activate   # Python 3.12 or newer
 python3 -m pip install -r requirements.txt
 python3 -I make_provenance.py --verify     # SHA-256 of every distributed file and the chain hash
 python3 -I run_all.py --rapido             # integrity, tests and seal (seconds)

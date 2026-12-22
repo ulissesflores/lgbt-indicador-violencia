@@ -60,7 +60,6 @@ import json
 import math
 import os
 import re
-import sys
 import textwrap
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
@@ -328,7 +327,7 @@ def fig1():
             ax.text(xm, y + rh / 2 + 0.3, T("a pessoa diz a orientação; sem motivo do agressor"), ha="center", va="center", fontsize=MIN_PT, color=INK2)
         else:
             ax.plot([cx[0] + wc / 2], [y + rh / 2], "o", color=PALETA["sv"], ms=6)
-            for k, txt in zip((1, 2, 3), (e2, e3, e4)):
+            for k, txt in zip((1, 2, 3), (e2, e3, e4), strict=False):
                 t, c = tx(txt, cpl=13 if (nome == "SIM" and k == 3) else 15)
                 _caixa(ax, cx[k], y, wc, rh, t, ec, fc, cpl=c)
                 ax.annotate("", xy=(cx[k], y + rh / 2), xytext=(cx[k - 1] + (wc if k > 1 else wc / 2 + 0.08), y + rh / 2),
@@ -360,7 +359,7 @@ def fig2():
     y = list(range(len(ORDEM)))[::-1]
     off = 0.17
     for g, cor, dy, rot in (("lgb", LGB, off, "LGB+"), ("het", HET, -off, "Heterossexuais")):
-        for k, yv in zip(ORDEM, y):
+        for k, yv in zip(ORDEM, y, strict=False):
             v, (lo, hi) = d[k][g], d[k][g + "_ic"]
             a.errorbar([v], [yv + dy], xerr=[[v - lo], [hi - v]], fmt="o", ms=5, color=cor, ecolor=cor, elinewidth=1.6,
                        capsize=2.2, label=T(rot) if k == ORDEM[0] else None)
@@ -374,7 +373,7 @@ def fig2():
     a.set_ylim(-0.6, len(ORDEM) - 0.4)
     for tipo, mk, fc, rot in (("rp", "o", "white", "razão bruta"), ("rpaj", "s", ESTAT, "razão ajustada")):
         dy = off if tipo == "rp" else -off
-        for k, yv in zip(ORDEM, y):
+        for k, yv in zip(ORDEM, y, strict=False):
             v, (lo, hi) = d[k][tipo], d[k][tipo + "_ic"]
             b.errorbar([v], [yv + dy], xerr=[[v - lo], [hi - v]], fmt=mk, ms=5, mfc=fc, mec=ESTAT, color=ESTAT,
                        elinewidth=1.6, capsize=2.2, label=T(rot) if k == ORDEM[0] else None)
@@ -433,7 +432,7 @@ def fig3():
         ax.text(cx, cy - R - 0.13, T(nome), ha="center", va="top", fontsize=9, fontweight="bold", color=INK)
         if nome == "LGB+":
             ang = 90.0
-            for v, c in zip(fatias[nome], cores):
+            for v, c in zip(fatias[nome], cores, strict=False):
                 meio = math.radians(ang - 360 * v / total[nome] / 2)
                 ang -= 360 * v / total[nome]
                 if v >= 1.8:
@@ -449,7 +448,7 @@ def fig3():
     bx = fig.add_axes([0.74, 0.3, 0.24, 0.64])
     itens = [(k, {"Amigo(a), colega\nou vizinho(a)": "Amigo, colega\nou vizinho", "Parceiro(a) ou ex": "Parceiro ou ex", "Pessoa desconhecida": "Desconhecido"}.get(r, r), c) for k, r, c in TIPOS] + [("Pessoa conhecida (todos acima)", "Qualquer conhecido", INK)]
     itens = [itens[i] for i in (0, 1, 2, 4, 3)]
-    for i, (k, rot, c) in enumerate(itens):
+    for i, (k, _rot, c) in enumerate(itens):
         y = len(itens) - 1 - i
         m, lo, hi = (float(ajust[k][x]) for x in ("medida", "ic_lo", "ic_hi"))
         bx.plot([lo, hi], [y, y], color=c, lw=2, solid_capstyle="round")
@@ -505,10 +504,10 @@ def fig4():
     cores = [cor_u[d[x]["unidade"]] for x in anos]
     barras = b.bar([xm[x] for x in anos], [v / 1000 for v in alt], width=0.72, color=[PALETA["estat_cl"] if d[x]["unidade"] == "denuncias" else "white" for x in anos],
                    edgecolor=cores, linewidth=1.6)
-    for p_, x in zip(barras, anos):
+    for p_, x in zip(barras, anos, strict=False):
         if x == 2026:
             p_.set_hatch("///"), p_.set_edgecolor(PALETA["estat"])
-    for x, p_ in zip(anos, barras):
+    for x, p_ in zip(anos, barras, strict=False):
         pc = 100 * d[x]["lgbt"] / d[x]["canal"]
         b.text(p_.get_x() + p_.get_width() / 2, p_.get_height() + 12, f"{br(pc, 1)}%", ha="center", fontsize=MIN_PT, color=INK, fontweight="bold")
     b.set_xlim(2010.6, 2027.3), b.set_ylim(0, 760)
@@ -573,7 +572,7 @@ def fig8():
                 [("d100_linhas", {"color": INK2}), ("d100_den", {})]),
                ("d  Fichas do SUS com motivo marcado como LGBTfobia", [("sinan", {})]),
                ("e  Boletins de ocorrência por homofobia ou transfobia (Anuário)", [("bo", {})])]
-    for ax, (tit, ss) in zip(axs[1:], painéis):
+    for ax, (tit, ss) in zip(axs[1:], painéis, strict=False):
         for k, kw in ss:
             linha(ax, s[k], **({"color": ESTAT} | kw))
         ax.set_title(T(tit), loc="left", fontsize=8, color=INK)

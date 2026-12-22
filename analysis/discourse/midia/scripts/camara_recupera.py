@@ -44,14 +44,14 @@ import os as _os
 import pathlib as _pl
 
 REPO_ROOT = _os.environ.get("REPO_ROOT") or str(_pl.Path(__file__).resolve().parents[4])  # raiz configurável
-import calendar, hashlib, json, os, sys, time, urllib.request, urllib.error
+import json, os, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 RAW = (REPO_ROOT + "/sources/public/q1-textointegral/discurso/midia/camara")
 API = "https://dadosabertos.camara.leg.br/api/v2"
 
 
 def get(u):
-    for t in range(3):
+    for _t in range(3):
         try:
             req = urllib.request.Request(u, headers={"Accept": "application/json", "User-Agent": "pesquisa-lgbt-midia/1.0 (leitura publica)"})
             with urllib.request.urlopen(req, timeout=60) as r:
