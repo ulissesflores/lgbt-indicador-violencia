@@ -158,7 +158,7 @@ TEXTOS = {
             "{n} of {n0} supported by the source ({pct}%). Not a rate. * In full or in part."
         ),
         "bo_rotulo": "POLICE REPORTS, FBSP YEARBOOK",
-        "bo_titulo": "Records of homophobia or transphobia",
+        "bo_titulo": "Racism by homophobia or transphobia",
         "bo_texto": (
             "The same series fits with the",
             "same error if violence was",
@@ -205,7 +205,7 @@ TEXTOS = {
             "{n} de {n0} sustentados pela fonte ({pct}%). Não é taxa. * No todo ou em parte."
         ),
         "bo_rotulo": "BOLETINS DE OCORRÊNCIA, ANUÁRIO DO FBSP",
-        "bo_titulo": "Registros de homofobia ou transfobia",
+        "bo_titulo": "Racismo por homofobia ou transfobia",
         "bo_texto": (
             "A mesma série se ajusta,",
             "com o mesmo erro, a uma",
@@ -255,7 +255,7 @@ TEXTOS = {
             "No es una tasa. * Total o parcialmente."
         ),
         "bo_rotulo": "DENUNCIAS POLICIALES, ANUARIO DEL FBSP",
-        "bo_titulo": "Registros de homofobia o transfobia",
+        "bo_titulo": "Racismo por homofobia o transfobia",
         "bo_texto": (
             "La misma serie encaja, con",
             "el mismo error, con una",
@@ -304,7 +304,7 @@ TEXTOS = {
             "{n} su {n0} sostenuti dalla fonte ({pct}%). Non è un tasso. * Del tutto o in parte."
         ),
         "bo_rotulo": "DENUNCE ALLA POLIZIA, ANNUARIO FBSP",
-        "bo_titulo": "Registrazioni di omofobia o transfobia",
+        "bo_titulo": "Razzismo per omofobia o transfobia",
         "bo_texto": (
             "La stessa serie si adatta,",
             "con lo stesso errore, a una",
@@ -344,7 +344,7 @@ TEXTOS = {
         "ggb_etapas": ("נדגמו", "המקור נמצא", "תואם, מלא או חלקי", "מוות אלים", "קורבן להט״ב+"),
         "ggb_rodape": "{n} מתוך {n0} נתמכו במקור ({pct}%). זה אינו שיעור.",
         "bo_rotulo": "תלונות במשטרה, השנתון של FBSP",
-        "bo_titulo": "רישומים של הומופוביה או טרנספוביה",
+        "bo_titulo": "גזענות בשל הומופוביה או טרנספוביה",
         # בעברית בלי סימן לפני המספר: "עולה ב־15%" במקום "+15%", כדי שהסימן לא יתהפך
         "bo_texto": (
             "אותה סדרה מתאימה, באותה",
@@ -352,7 +352,7 @@ TEXTOS = {
             "עולה ב־{sobe}% או יורדת",
             "ב־{cai}% בשנה.",
         ),
-        "bo_aviso": "רישומים, לא שכיחות.",
+        "bo_aviso": "רישומים, לא היארעות.",
         "res_titulo": "אלימות שדווחה ב־12 החודשים האחרונים, לפי סוג",
         "res_tipos": ("פיזית", "מינית", "פסיכולוגית"),
         "res_grupos": (f"LGB+{_LRM}", "הטרוסקסואלים"),
