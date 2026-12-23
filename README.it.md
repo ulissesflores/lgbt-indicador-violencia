@@ -149,7 +149,7 @@ Dove si trova ciascun risultato nel repository, file per file:
 | Gli adulti LGB+ dichiarano più violenza fisica, sessuale e psicologica degli adulti eterosessuali (2019) | Che questo divario misuri discriminazione o stile di vita: i dati non distinguono le due cose |
 | Le fonti pubbliche esaminate non hanno fornito un tasso nazionale di mortalità LGBT+ | Che le persone LGBT+ vengano o non vengano uccise più spesso di altre |
 | Denunce alla polizia, segnalazioni alla linea telefonica e notifiche misurano la registrazione | Che la violenza contro le persone LGBT+ sia aumentata o diminuita sotto un qualsiasi governo |
-| Nei 21 cambi, da un anno all'altro, del partito e del punteggio ideologico registrati del governo, senza un altro cambio vicino e con finestre complete, negli stati e nel Distretto Federale, la variazione mediana del tasso di omicidi rispetto a quello nazionale è stata del −10,2% (8 in aumento, 13 in calo), contro +6,7% in un riferimento ricampionato senza un cambio di questo tipo; confronto esplorativo | Che questa differenza sia un effetto del governo |
+| Nei 21 cambi, da un anno all'altro, del partito e del punteggio ideologico del governo, entrambi registrati, senza un altro cambio vicino e con finestre complete, negli stati e nel Distretto Federale, la variazione mediana del tasso di omicidi rispetto a quello nazionale è stata del −10,2% (8 in aumento, 13 in calo), contro +6,7% in un riferimento ricampionato senza un cambio di questo tipo; confronto esplorativo | Che questa differenza sia un effetto del governo |
 | 50 dei 160 casi campionati dalla lista del 2019 (31,3%) sono stati sostenuti dalla fonte che la lista stessa cita | Che la lista sia completa, o che sia inventata |
 
 ## Integrità

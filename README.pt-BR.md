@@ -145,7 +145,7 @@ Onde cada resultado está no repositório, arquivo por arquivo:
 | Adultos LGB+ relatam mais violência física, sexual e psicológica que adultos heterossexuais (2019) | Que essa diferença mede discriminação ou estilo de vida: os dados não separam as duas coisas |
 | As fontes públicas examinadas não forneceram uma taxa nacional de mortalidade LGBT+ | Que pessoas LGBT+ são ou não são mortas com mais frequência que as demais |
 | Registros policiais, denúncias telefônicas e notificações medem o registro | Que a violência contra pessoas LGBT+ subiu ou caiu sob qualquer governo |
-| Nas 21 mudanças, de um ano para o outro, do partido e do escore ideológico registrados do governo, sem outra mudança próxima e com janelas completas, em estados e no Distrito Federal, a variação mediana da taxa de homicídios em relação à nacional foi de −10,2% (8 subiram, 13 caíram), contra +6,7% numa referência reamostrada sem mudança desse tipo; comparação exploratória | Que essa diferença seja efeito do governo |
+| Nas 21 mudanças, de um ano para o outro, do partido e do escore ideológico do governo, ambos registrados, sem outra mudança próxima e com janelas completas, em estados e no Distrito Federal, a variação mediana da taxa de homicídios em relação à nacional foi de −10,2% (8 subiram, 13 caíram), contra +6,7% numa referência reamostrada sem mudança desse tipo; comparação exploratória | Que essa diferença seja efeito do governo |
 | 50 dos 160 casos amostrados da lista de 2019 (31,3%) foram sustentados pela fonte que a própria lista cita | Que a lista é completa, ou que é inventada |
 
 ## Integridade

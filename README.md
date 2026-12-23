@@ -144,7 +144,7 @@ Where each result lives in the repository, file by file:
 | LGB+ adults report more physical, sexual and psychological violence than heterosexual adults (2019) | That this gap measures discrimination or lifestyle: the data do not separate the two |
 | The public sources examined did not yield a national LGBT+ mortality rate | That LGBT+ people are or are not killed more often than others |
 | Police reports, hotline complaints and notifications measure recording | That violence against LGBT+ people rose or fell under any government |
-| Across the 21 year-to-year changes in the recorded party and ideology score of the government with no other change nearby and complete windows, in states and the Federal District, the median change in the homicide rate relative to Brazil's was −10.2% (8 rose, 13 fell), against +6.7% in a resampled reference without one; exploratory comparison | That this difference is an effect of government |
+| Across the 21 year-to-year changes in the recorded party and ideology score of the government with no other change nearby and complete windows, in states and the Federal District, the median change in the homicide rate relative to Brazil's was −10.2% (8 rose, 13 fell), against +6.7% in a resampled reference without such a change; exploratory comparison | That this difference is an effect of government |
 | 50 of the 160 sampled 2019 list cases (31.3%) were supported by the source the list itself cites | That the list is complete, or that it is invented |
 
 ## Integrity
