@@ -1,5 +1,5 @@
 {
- "chain_hash": "7c2993c3323b79a938d0ef3ecbcd298382afc4f48522936a7a2647b351a09194",
+ "chain_hash": "787ea612001b02ecb9b7138e877c295d1addec0b7c8366f367538790fbe03abf",
  "n_arquivos": 789,
  "arquivos": [
   {
@@ -96,23 +96,23 @@
   },
   {
    "arquivo": "README.es.md",
-   "sha256": "7bf278d7e93cb5f43490becfa25404b8b628f3887d13443b179be1fa79ae4232"
+   "sha256": "4afe25d9a6b6318de57e6d38f8360c43b37c41798d2c6df86e83cc0f8696241d"
   },
   {
    "arquivo": "README.he.md",
-   "sha256": "af0b8229bb7c2dc04d42c87c842e12e99da727486e18bafe83da9bb1a2285918"
+   "sha256": "11a6adba15e61ca9ad25cb42404e6afb54e3f7634ce2cecdbada1f9fa1a8d05a"
   },
   {
    "arquivo": "README.it.md",
-   "sha256": "183f21f5fc065780b6e000e1feab10bafd1498684a76d1143bfa2377a7cbc483"
+   "sha256": "00dc138ba6cf7122e1c9de99f76eaccd0efb0a8eb5af2227f096e3d40eee6dfe"
   },
   {
    "arquivo": "README.md",
-   "sha256": "decfbbbcf31e808999708a58a58ab651d1855d1cc78ad30e49022e6c950b434d"
+   "sha256": "0b61a0ec0e602da80019a5a4023ff4b55732c8ddcc1b15283193c9d31fca5f5f"
   },
   {
    "arquivo": "README.pt-BR.md",
-   "sha256": "2b093bfe462bd96669d6b6222029a2b9f0f467031327a531bb7c8b936b1bbfe5"
+   "sha256": "2028a7441f91ff419010704d40cc39a928d0618156e645a0cd6c3ef5da8b593c"
   },
   {
    "arquivo": "REPRODUCIBILITY.md",
@@ -2936,7 +2936,7 @@
   },
   {
    "arquivo": "manifest/SHA256SUMS.txt",
-   "sha256": "4bed6f1ff0d7df9e850613bacee88444e0b924f04382db13c06c5f849588a949"
+   "sha256": "78d5621cec7dac06e15cebfd0e9bc2c1615641d2ba7a003e6016b61ce8c28268"
   },
   {
    "arquivo": "paper_numbers.json",
