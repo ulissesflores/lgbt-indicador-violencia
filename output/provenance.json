@@ -1,6 +1,6 @@
 {
- "chain_hash": "d8da05c19ab65bf5eaa411ef916ff893b60d05815b1e07179de285c5a71b7eff",
- "n_arquivos": 788,
+ "chain_hash": "a75bc74db796d6b4d69f4a2ca4bc464a3b098a7510cdc19d93f3c22148e033fa",
+ "n_arquivos": 789,
  "arquivos": [
   {
    "arquivo": ".bestpractices.json",
@@ -48,11 +48,11 @@
   },
   {
    "arquivo": ".zenodo.json",
-   "sha256": "fc076f7fbcf19d283aaf5b60aaf83368720168f8f3b4734035597dde40a4c181"
+   "sha256": "44bce221f6c1c5e99b6993da2d298c3683237af15337daa18a88812036dc7535"
   },
   {
    "arquivo": "CITATION.cff",
-   "sha256": "32e7f870c0b38d6eeaa174e155b7e411da70f2158638d49b6357f31c1472b116"
+   "sha256": "b694807116b17705bd5607f3aac9a32083aecee959c0171625513da8f74040d9"
   },
   {
    "arquivo": "CODE_OF_CONDUCT.md",
@@ -96,23 +96,23 @@
   },
   {
    "arquivo": "README.es.md",
-   "sha256": "6dd04c4b3fdbe9a732accc54a6a65b14c05751bfa317902165941e1bd758df18"
+   "sha256": "b0bee4a4c67a1a2cf453b37dd5723a0599ffecb1f0d5198238de337e1862b479"
   },
   {
    "arquivo": "README.he.md",
-   "sha256": "826f10700d4d831978311a07145e11fe0c1e7daf3072d4d327a0c3c9333b820b"
+   "sha256": "0b3759afafe2a4668ed08775f22b899ebb4031d78ae7874f4f1c05ea3ed4551a"
   },
   {
    "arquivo": "README.it.md",
-   "sha256": "1dc151846c77eb72a4208d7f4f15cf3c49630e0e0eb9dc0e9448be42b7a95d64"
+   "sha256": "6f388cd5fdfc07a1aa88a6f22f1e932627e111b07acd5bfe56f7d7cdf1f3accc"
   },
   {
    "arquivo": "README.md",
-   "sha256": "2bc84a9fa274e7ee40d2b255a67559742ea3d18a44a6f9499b67e254dd0360a7"
+   "sha256": "a012338f112d7f289b729891a998a996b856b910694a32f108f169a90aac2a9b"
   },
   {
    "arquivo": "README.pt-BR.md",
-   "sha256": "96e4cc384fcd699a9909ce2638185c3d0f2c1d95f2b1e6a31e3056af1dfb623f"
+   "sha256": "6a1cae154c4136dfaedf3b1af03e1ae3dab437c7d59152d6ff7437fd4a85114c"
   },
   {
    "arquivo": "REPRODUCIBILITY.md",
@@ -1356,83 +1356,83 @@
   },
   {
    "arquivo": "assets/brand/banner-en-dark.svg",
-   "sha256": "5a12e82f2b697025075c554713411559e9f2ef4eb8293fa92fd594a8a0f55adc"
+   "sha256": "73126300e05cacfa09af217c62e727c55059158c659aa52973bdb5016444400d"
   },
   {
    "arquivo": "assets/brand/banner-en-light.svg",
-   "sha256": "5f4eb5b106a3ddf795e309c41a2ae8b320bd7709fa60c15e2f3b3dadfc4b2690"
+   "sha256": "cc5adcb7b237f554e16f9bbf96ad7502c2ce2e5c3af4ffbed9c6dd4dac341ed1"
   },
   {
    "arquivo": "assets/brand/banner-es-dark.svg",
-   "sha256": "1b39e5880cb48341affeb03814aba6ecdbe7d4b0b7b014e5993515ee9630e070"
+   "sha256": "1c53752683335a16e341db49c95415d9d0fbf0bbf86108b00cc9814441f30a85"
   },
   {
    "arquivo": "assets/brand/banner-es-light.svg",
-   "sha256": "fd142447785ceb7b4a91691441393ad4f7e551432a37f7433c62b3018e74b3b2"
+   "sha256": "1d0f151047e7492ee8cabefb49a1558aff892fa42826deb30311a16d7e628670"
   },
   {
    "arquivo": "assets/brand/banner-he-dark.svg",
-   "sha256": "b1136ba7698c7235b7832bac492a2e1d6a3139fe4280127e911775510326afdb"
+   "sha256": "b4edf95f24a1b00071f5941b889d20a5221676f3a2d760971182e05742ab3828"
   },
   {
    "arquivo": "assets/brand/banner-he-light.svg",
-   "sha256": "cb40968b3b7f09ba8c674d9b0b5f485e83534f5cc4c612659683b9cd15712cd0"
+   "sha256": "45f560aa010db1d3a653c7d547579b456b59c4547ddbd21c98b55e77ddec6497"
   },
   {
    "arquivo": "assets/brand/banner-it-dark.svg",
-   "sha256": "2ebb23ad0f0edc54cd73f3b4b20730617075cd395111a0cbf2c009e97c012314"
+   "sha256": "145b22233602ce1bdeec0bc43fe7e584812dd3c7a36a4dd27ba12c7c8f7183ec"
   },
   {
    "arquivo": "assets/brand/banner-it-light.svg",
-   "sha256": "19ce09df79361f49e651d5a8e8744be68d7be2795b7799150b510300745567a5"
+   "sha256": "10b82e02a1cd4103c5fd1621abb9e2516b51871b03f35dacc3d71204fc375831"
   },
   {
    "arquivo": "assets/brand/banner-pt-BR-dark.svg",
-   "sha256": "22367fb4958b451204b74bb114e4e9dbad2cd54691712f3f828131cf4f92b622"
+   "sha256": "2e2d1d72680060ec4255cf9ad681bf6ef28f4dabe2499cd50b6122263345f1b0"
   },
   {
    "arquivo": "assets/brand/banner-pt-BR-light.svg",
-   "sha256": "e216a9003c4cef65d61fd1227654624788b801f0e1c0d3b1c26c0d35fd0d38cc"
+   "sha256": "8927d447636349b6019b24c4b1f6c2b213165d41e49f227dba7b40184ad36aae"
   },
   {
    "arquivo": "assets/brand/findings-en-dark.svg",
-   "sha256": "4c9329e4059294bd8ef6ce0744451ce12cf510243f8b647d9fdc605a4c307e7f"
+   "sha256": "3075a3d40fbf1f5422256c4e217d05b0cae264a991f9d7fcf7ab19de65998447"
   },
   {
    "arquivo": "assets/brand/findings-en-light.svg",
-   "sha256": "0a56e430a7285752cd3e2db6556b6e7eca01c6beb276aab2f8abdcd34618bbd0"
+   "sha256": "0d476474f16153d303f7203babc55f7aa51acc676042d5bff9040cce25af175e"
   },
   {
    "arquivo": "assets/brand/findings-es-dark.svg",
-   "sha256": "d71d63de5eae1e2896c1d901c0d51a4b618e5f682e4f3f8fdd8a66df0c36eb20"
+   "sha256": "388ed73ce3a43f6a1f7f75916879e6e74a3fdd6ee357abc19e9c32bab6d8f1a0"
   },
   {
    "arquivo": "assets/brand/findings-es-light.svg",
-   "sha256": "5a6a2b2f3ee329c68766603306bd78a6ea33a457c223524b473ab6ae6e10d543"
+   "sha256": "a925717005fda8dab352cd3331f5ead06f95e032db985733dd1f5333c5d9f785"
   },
   {
    "arquivo": "assets/brand/findings-he-dark.svg",
-   "sha256": "3e0600d85486a8519bbc153e06da124faf4e819001531b817ca4fa6a4c8b6730"
+   "sha256": "3de1b91b71ae122af3680676125c07b9c5119e12e8e37960c36c87251c310258"
   },
   {
    "arquivo": "assets/brand/findings-he-light.svg",
-   "sha256": "b48b981650f938dcaa185065a7d51163991ecc630dfdfb50bf22110724e7774d"
+   "sha256": "a430f2cbc77a6907456f9907fd4331f108e926015a2cb16217e60db331225129"
   },
   {
    "arquivo": "assets/brand/findings-it-dark.svg",
-   "sha256": "f0c51d87e4a076f11d16938f7ce84bdb72079200b4888a01c5c22b59befa6d03"
+   "sha256": "dd762d4f98f59f8a4eb218fcc3eba41730c7a80e45c8f6e3ff68cd38347c3fc1"
   },
   {
    "arquivo": "assets/brand/findings-it-light.svg",
-   "sha256": "2248c739ac264fa4be0982ba0054b70af0ed3a7cfa7ba2166c777b099cafe528"
+   "sha256": "2a78d7ea39dbf246fca3eb30d5f22b02622bc05c8983e8bf8d0ea526f14bf967"
   },
   {
    "arquivo": "assets/brand/findings-pt-BR-dark.svg",
-   "sha256": "58a89966dea22ad0d295f878a9702570bfc7b54426f4f62c6e5497151f071eeb"
+   "sha256": "2b690549f47a0a66e8dc2433a5566783aa0c86ffe9f3bd4a52fde5de69256f48"
   },
   {
    "arquivo": "assets/brand/findings-pt-BR-light.svg",
-   "sha256": "c805a9c8d8636cf8b9a220bdba20a70cc0de02dba2d6908df8f779e0ff83bbaf"
+   "sha256": "725ae331955676532970505171940b8a7052e89e7d3e579b9831b11254765f7d"
   },
   {
    "arquivo": "assets/brand/icon.svg",
@@ -1448,7 +1448,7 @@
   },
   {
    "arquivo": "assets/brand/make_brand.py",
-   "sha256": "8a0c0c5aa8cc253fd88be689898a20fead585c1d95df6055ce222f6556794110"
+   "sha256": "0e1b8b53f87d0e57aff1fff25fc76e945ac1f935954196cb42631cfa6b77209e"
   },
   {
    "arquivo": "assets/brand/results-en-dark.svg",
@@ -1492,7 +1492,7 @@
   },
   {
    "arquivo": "codemeta.json",
-   "sha256": "f5ab54b58e252ad0f007d3c170089e8d3f2fa3f8d1b6538ff255136091ef8dbc"
+   "sha256": "1a0a8a329437f5b5ee321ea894eec87cd1843de9a3441139b180b8e82f13b0bc"
   },
   {
    "arquivo": "colab/replication.ipynb",
@@ -2319,8 +2319,12 @@
    "sha256": "10c13dee6f04616b5ea008df4dc0e2b1d4983c70663994f16091f25e2ca3670d"
   },
   {
+   "arquivo": "docs/adr/0012-readme-claims-limited-to-what-is-checked.md",
+   "sha256": "20ca59f5e631f5946eb3b8eaa0eb36b3d0f40503ed59a1e16a355a26db00c699"
+  },
+  {
    "arquivo": "docs/adr/README.md",
-   "sha256": "befca8283bb3a07042918f5d03424cfc3ea88f18e788fff84d9031f44da19e11"
+   "sha256": "e561c1f222fbf78af6dc2d0e38b5105f9efb236882e8e9496a78dc30e34554ed"
   },
   {
    "arquivo": "docs/code-reference.md",
@@ -2932,7 +2936,7 @@
   },
   {
    "arquivo": "manifest/SHA256SUMS.txt",
-   "sha256": "92f75c430357c5f5c004211c327e2efdf3c4dc4d957c6683cb3423005572318e"
+   "sha256": "e30feb4ce799b80d0e5c7ff2e66b6174538e089ee925fea076f30abf4c5d91ba"
   },
   {
    "arquivo": "paper_numbers.json",

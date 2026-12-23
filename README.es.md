@@ -11,7 +11,7 @@
 [![Code: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![Data and text: CC BY 4.0](https://img.shields.io/badge/data%20%26%20text-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](pyproject.toml)
-[![tests](https://img.shields.io/badge/tests-195_passing-brightgreen.svg)](tests/)
+[![pytest: 195 passing](https://img.shields.io/badge/pytest-195_passing-brightgreen.svg)](https://github.com/ulissesflores/lgbt-indicador-violencia/actions/workflows/verify.yml)
 [![verify](https://github.com/ulissesflores/lgbt-indicador-violencia/actions/workflows/verify.yml/badge.svg)](https://github.com/ulissesflores/lgbt-indicador-violencia/actions/workflows/verify.yml)
 [![REUSE compliant](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/ulissesflores/lgbt-indicador-violencia/badge)](https://scorecard.dev/viewer/?uri=github.com/ulissesflores/lgbt-indicador-violencia)
@@ -26,25 +26,24 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-es-dark.svg">
-  <img src="assets/brand/findings-es-light.svg" width="100%" alt="Cuatro hallazgos. Encuesta Nacional de Salud de 2019: violencia física en los últimos 12 meses, 14,70% de los adultos LGB+ frente al 3,82% de los heterosexuales, razón ajustada 2,82 (intervalo del 95%, 2,16 a 3,68). Registros de defunción: no hay tasa nacional de mortalidad LGBT+, porque el certificado de defunción no registra ni la orientación sexual ni la identidad de género. Lista del Grupo Gay da Bahia, muestra de 2019: de los 160 casos sorteados, 106 tuvieron la fuente encontrada, 88 coincidieron, 74 eran una muerte violenta y 50 tenían una víctima LGBT+; no es una tasa ni un total. Denuncias policiales de homofobia o transfobia: 783 en 2022, 1.633 en 2023, 2.567 en 2024 y 3.481 en 2025; la misma serie encaja con una violencia estable, en aumento o en descenso; registros, no incidencia.">
+  <img src="assets/brand/findings-es-light.svg" width="100%" alt="Cuatro hallazgos. Encuesta Nacional de Salud de 2019: violencia física en los últimos 12 meses, 14,70% de los adultos LGB+ frente al 3,82% de los heterosexuales, razón ajustada 2,82 (intervalo del 95%, 2,16 a 3,68). Registros de defunción: no dan una tasa de mortalidad LGBT+, porque el certificado de defunción no registra ni la orientación sexual ni la identidad de género. Lista del Grupo Gay da Bahia, muestra de 2019: de los 160 casos sorteados, se encontró la fuente citada en 106, 88 coincidían total o parcialmente; las fuentes respaldaron 74 muertes violentas, 50 de ellas con una víctima LGBT+ identificada; no es una tasa ni un total. Denuncias policiales clasificadas como racismo por homofobia o transfobia: 783 en 2022, 1.633 en 2023, 2.567 en 2024 y 3.481 en 2025; la misma serie encaja con una violencia estable, en aumento o en descenso; registros, no incidencia.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/demo/verify-dark.gif">
-  <img src="assets/demo/verify-light.gif" width="100%" alt="Grabación de terminal: make_provenance.py --verify imprime el hash de la cadena de cada archivo distribuido; luego run_all.py --rapido ejecuta las pruebas que fijan cada número publicado y verifica el sello de nuevo">
+  <img src="assets/demo/verify-light.gif" width="100%" alt="Grabación de terminal: make_provenance.py --verify imprime el hash de la cadena de la versión v1.3.0; luego run_all.py --rapido ejecuta las pruebas rápidas y verifica el sello de nuevo">
 </picture>
-<p align="center"><sub>Reproducción de la verificación sellada, sin red: el sello y, después, las pruebas que fijan cada número publicado. Guion en <a href="https://github.com/charmbracelet/vhs">vhs</a> en <a href="assets/demo/">assets/demo/</a>; regrabada después del sello final. La grabación del terminal está en inglés.</sub></p>
+<p align="center"><sub>La comprobación del sello y las pruebas rápidas, sin red. Guion en <a href="https://github.com/charmbracelet/vhs">vhs</a> en <a href="assets/demo/">assets/demo/</a>. Grabada con el sello de la versión v1.3.0; los comentarios están en inglés y los scripts imprimen en portugués.</sub></p>
 
 > [!IMPORTANT]
 > **Hallazgo.** En la Encuesta Nacional de Salud de 2019, el 14,70% de los adultos lesbianas, gais, bisexuales u otros no
 > heterosexuales (LGB+) declaró violencia física en el año anterior, frente al 3,82% de los adultos heterosexuales; la
-> razón ajustada es 2,82 (intervalo del 95%, 2,16 a 3,68). Los registros de defunción brasileños no recogen ni la
-> orientación sexual ni la identidad de género, por lo que no existe una tasa nacional de mortalidad LGBT+. De 160 casos
-> muestreados de la lista del Grupo Gay da Bahia de 2019, 50 se confirmaron por la fuente citada (48 por noticias): la
-> lista no es ni una tasa ni un total, y los casos no verificados no son casos inventados. Tras 67 cambios de partido del
-> gobernador, la tasa de homicidios del estado, en relación con la nacional, varió −0,7% (mediana), frente a +4,6% sin
-> cambio; solo en los 21 cambios sin otro cambio cercano la caída es marcada (−10,2%, frente a +6,7%). La comparación
-> es exploratoria y muestra coincidencia, no un efecto del gobierno.
+> razón ajustada es 2,82. El certificado de defunción brasileño no registra ni la orientación sexual ni la identidad de
+> género, y las fuentes públicas examinadas no proporcionaron una tasa nacional de mortalidad LGBT+. La lista del Grupo
+> Gay da Bahia no es ni una tasa ni un total: la fuente que cita respaldó algo menos de un tercio de una muestra
+> aleatoria, y no poder verificar un caso no demuestra que sea inventado. La comparación de los homicidios tras los cambios
+> de partido del gobernador es exploratoria y muestra coincidencia, no un efecto del gobierno. Los números y los
+> intervalos están en los resultados, más abajo.
 
 ## El artículo
 
@@ -53,11 +52,11 @@ español saldrá con DOI propio; hasta entonces, el artículo está en inglés y
 
 | Edición | Archivo |
 |---|---|
-| Inglés | [`docs/paper/paper-final-en.pdf`](docs/paper/paper-final-en.pdf) |
-| Portugués (Brasil), original | [`docs/paper/paper-final.pdf`](docs/paper/paper-final.pdf) |
+| Inglés | [`docs/paper/paper-final-en.pdf`](docs/paper/paper-final-en.pdf) · DOI [10.5281/zenodo.24487060](https://doi.org/10.5281/zenodo.24487060) |
+| Portugués (Brasil), original | [`docs/paper/paper-final.pdf`](docs/paper/paper-final.pdf) · DOI [10.5281/zenodo.24487045](https://doi.org/10.5281/zenodo.24487045) |
 
-Las ediciones en español y en italiano de la v1.2.0 no forman parte de esta versión: traen dos lecturas corregidas en
-[`docs/corrections.md`](docs/corrections.md) y volverán, cada una con su propio DOI. Cada edición tiene su propio DOI y
+Las ediciones en español y en italiano de la v1.2.0 no forman parte de esta versión y volverán, cada una
+con su propio DOI. Cada edición actual tiene su DOI y
 figuras con etiquetas en su idioma; el código de las figuras en `figures/` conserva las etiquetas en portugués del
 estudio.
 
@@ -67,16 +66,17 @@ estudio.
    brasileño, de uno y otro lado, se contrastan con las mismas fuentes públicas y con un vocabulario de veredictos fijo,
    en el que "no verificable" es una respuesta y "falso" nunca se usa para una afirmación sobre motivación o
    mortalidad. Ocho componentes del análisis fueron prerregistrados, cada uno con su marca de tiempo y su SHA-256.
-2. **Un reanálisis de la única encuesta que mide la brecha.** Los microdatos de la Encuesta Nacional de Salud de 2019,
+2. **Un reanálisis de la Encuesta Nacional de Salud de 2019.** Sus microdatos,
    bajo el diseño muestral complejo: los adultos LGB+ declaran violencia física 3,84 veces más que los heterosexuales
    sin ajuste y 2,82 veces después de ajustar, y la brecha se mantiene con ajustes separados por estado civil, cónyuge
    en el hogar y modo de entrevista.
-3. **Una auditoría por muestra aleatoria del recuento más citado.** 160 casos sorteados de la lista del Grupo Gay da
-   Bahia de 2019, cada uno contrastado con la fuente que la propia lista cita. Cincuenta se confirman; la lista no es
-   ni una tasa ni un total, y los casos no verificados no son casos inventados.
-4. **Cada número publicado, convertido en prueba.** Las pruebas fijan cada número del artículo al archivo que lo
-   produjo, y un único hash de cadena SHA-256 sella código, pruebas, datos y resultados derivados. Los microdatos
-   oficiales no se redistribuyen; los scripts los descargan y comprueban cada archivo contra el SHA-256 esperado.
+3. **Una auditoría por muestra aleatoria del recuento del Grupo Gay da Bahia.** 160 casos sorteados de la lista de 2019.
+   La fuente que la lista cita se recuperó en 106. En 50, diez de ellos por coincidencia parcial, respaldó una muerte
+   violenta y una víctima LGBT+. No poder verificar un caso no demuestra que sea inventado.
+4. **Números publicados, convertidos en pruebas.** El verificador compara 5.058 valores listados del artículo con los
+   archivos de este repositorio y informa, por categoría, de otros 403 que no comprueba. Un hash de cadena SHA-256 sella código, pruebas, datos y
+   resultados derivados. Los microdatos oficiales no se redistribuyen: los scripts de la PNS, el SIM, el Sinan y el TSE
+   comprueban el SHA-256 esperado de cada descarga, y el del Disque 100 comprueba solo el tamaño.
 
 ## De un vistazo
 
@@ -95,13 +95,13 @@ estudio.
 ```bash
 python3 -m venv .venv && . .venv/bin/activate   # Python 3.12 or newer
 python3 -m pip install -r requirements.txt
-python3 -I make_provenance.py --verify     # SHA-256 of every distributed file and the chain hash
+python3 -I make_provenance.py --verify     # SHA-256 of the sealed files and the chain hash
 python3 -I run_all.py --rapido             # integrity, tests and seal (seconds)
 python3 -I run_all.py                      # also recomputes the derived results in a separate copy (minutes)
 shasum -a 256 -c docs/paper/SHA256SUMS.txt # the paper PDF
 ```
 
-Salida esperada de los dos primeros comandos (los scripts imprimen en el portugués del estudio):
+Salida esperada de los dos comandos de comprobación (los scripts imprimen en el portugués del estudio):
 
 ```text
 provenance verified: <chain hash> (<n> arquivos)
@@ -115,9 +115,9 @@ volver a ejecutarse, y por qué, está en [`REPRODUCIBILITY.md`](REPRODUCIBILITY
 
 Sin instalar nada: [`colab/replication.ipynb`](colab/replication.ipynb) ([abrir en
 Colab](https://colab.research.google.com/github/ulissesflores/lgbt-indicador-violencia/blob/main/colab/replication.ipynb))
-clona este repositorio, verifica el sello, ejecuta `run_all.py` y muestra cada número que imprime el artículo junto al
-valor del archivo que lo contiene; opcionalmente descarga del IBGE los microdatos de la PNS 2019 y vuelve a ejecutar
-los cinco scripts que los leen.
+clona este repositorio, verifica el sello, ejecuta `run_all.py` y compara los 5.058 valores listados con los
+archivos que los contienen; opcionalmente descarga del IBGE los microdatos de la PNS 2019 y vuelve a ejecutar cinco
+scripts que los leen.
 
 ## Resultados
 
@@ -131,14 +131,14 @@ Los cuatro números principales están dibujados en las tarjetas de la parte sup
 
 | Afirmación en el debate | Qué muestran los datos | Qué no muestran |
 |---|---|---|
-| Los adultos LGB+ declaran más violencia física que los adultos heterosexuales | 14,70% frente a 3,82% en 12 meses, razón ajustada 2,82 | El tipo de agresor ni el motivo |
+| Los adultos LGB+ declaran más violencia física que los adultos heterosexuales | 14,70% frente a 3,82% en 12 meses, razón ajustada 2,82 (intervalo del 95%, 2,16 a 3,68) | El motivo; el artículo analiza por separado el tipo de agresor |
 | También declaran más violencia sexual y psicológica | Sexual 4,86% frente a 0,68%; psicológica 40,03% frente a 16,73% | El motivo; las personas trans no se identifican |
 | Las denuncias policiales de homofobia y transfobia se dispararon, luego la violencia se disparó | Las denuncias pasaron de 783 (2022) a 3.481 (2025), y la misma serie es compatible con una violencia estable, en aumento o en descenso | Que la violencia se mantuvo estable |
-| Las personas LGBT+ mueren más en Brasil | El certificado de defunción no registra ni la orientación sexual ni la identidad de género, por lo que no existe una tasa nacional | Que mueran en la misma proporción |
+| Las personas LGBT+ mueren más en Brasil | El certificado de defunción no registra ni la orientación sexual ni la identidad de género, por lo que los registros de defunción no dan una tasa nacional | Que mueran en la misma proporción |
 | Las personas LGB+ mueren más fuera de Brasil | En Inglaterra y Gales, quienes se declararon LGB+ en el Censo tuvieron una mortalidad por todas las causas 31% mayor (razón 1,31) | No es homicidio, y no se aplica a Brasil |
-| Las cifras del Grupo Gay da Bahia son inventadas | En 50 de los 160 casos sorteados de 2019, la fuente citada respaldaba una muerte violenta y una víctima LGBT+ | Que la lista sea completa |
-| Un gobierno de derecha (o de izquierda) cambia los niveles de homicidio | El panel no halló una asociación detectable entre el partido del gobernador y el homicidio general (de −12,3% a +12,4%); en los 21 cambios de partido sin otro cambio cercano, la tasa del estado en relación con la de Brasil cayó (−10,2%, frente a +6,7%), en un análisis exploratorio | Que el gobierno sea irrelevante |
-| Brasil es el país que más personas LGBT+ mata | La búsqueda solo halló comparaciones de muertes notificadas de personas trans, sin cobertura común entre países; en el Parlamento, 1 de 49 intervenciones que usan esta frase cita una fuente primaria | Que Brasil mate poco |
+| Las cifras del Grupo Gay da Bahia son inventadas | En 50 de los 160 casos sorteados de 2019, la fuente citada respaldaba una muerte violenta y una víctima LGBT+ (48 por noticias; diez por coincidencia parcial) | Que la lista sea completa |
+| Un gobierno de derecha (o de izquierda) cambia los niveles de homicidio | No se detectó asociación entre un desplazamiento de cinco puntos en la escala ideológica del partido del gobernador y el homicidio general (intervalo del 95%, −12,3% a +12,4%) | Que el gobierno sea irrelevante |
+| Brasil es el país que más personas LGBT+ mata | La búsqueda solo halló comparaciones de muertes notificadas de personas trans, sin cobertura común entre países; de 49 intervenciones en el Parlamento con esta afirmación u otra similar sobre muertes LGBT+, una citó una fuente primaria según la regla literal de codificación | Que Brasil mate poco |
 
 Dónde está cada resultado en el repositorio, archivo por archivo:
 [`docs/reproducibility-and-result-locations.md`](docs/reproducibility-and-result-locations.md).
@@ -148,29 +148,30 @@ Dónde está cada resultado en el repositorio, archivo por archivo:
 | Se afirma | No se afirma |
 |---|---|
 | Los adultos LGB+ declaran más violencia física, sexual y psicológica que los adultos heterosexuales (2019) | Que esta brecha mida discriminación o estilo de vida: los datos no separan una cosa de la otra |
-| Ningún registro público permite una tasa nacional de mortalidad LGBT+ | Que las personas LGBT+ sean o no asesinadas con más frecuencia que otras |
+| Las fuentes públicas examinadas no proporcionaron una tasa nacional de mortalidad LGBT+ | Que las personas LGBT+ sean o no asesinadas con más frecuencia que otras |
 | Las denuncias policiales, las denuncias a la línea telefónica y las notificaciones miden el registro | Que la violencia contra personas LGBT+ haya subido o bajado bajo cualquier gobierno |
-| La tasa de homicidios del estado, en relación con la nacional, cayó tras los 21 cambios de partido del gobernador sin otro cambio cercano (−10,2%, frente a +6,7%); comparación exploratoria | Que esa caída sea efecto del gobierno |
-| 50 de los 160 casos muestreados de la lista de 2019 (31,3%) son verificables a partir de la fuente que la propia lista cita | Que la lista sea completa, o que sea inventada |
+| En los 21 cambios, de un año a otro, del partido y de la puntuación ideológica del gobierno, ambos registrados, sin otro cambio cercano y con ventanas completas, en estados y en el Distrito Federal, la variación mediana de la tasa de homicidios en relación con la nacional fue de −10,2% (8 subieron, 13 bajaron), frente a +6,7% en una referencia remuestreada sin un cambio de ese tipo; comparación exploratoria | Que esa diferencia sea efecto del gobierno |
+| 50 de los 160 casos muestreados de la lista de 2019 (31,3%) fueron respaldados por la fuente que la propia lista cita | Que la lista sea completa, o que sea inventada |
 
 ## Integridad
 
-[`output/hash-chain.md`](output/hash-chain.md) contiene un único hash de cadena SHA-256 sobre todos los archivos
-distribuidos: código, pruebas, datos, prerregistros y resultados derivados. Para comprobar que nada cambió desde el
-sello:
+[`output/hash-chain.md`](output/hash-chain.md) contiene un único hash de cadena SHA-256 sobre los archivos sellados:
+código, pruebas, datos, prerregistros y resultados derivados. Para comparar los archivos con él:
 
 ```bash
 python3 -I make_provenance.py --verify
+shasum -a 256 -c manifest/SHA256SUMS.txt
 ```
 
-Basta con la biblioteca estándar. Cuatro carpetas quedan fuera del sello por diseño: `docs/paper/`, comprobada por
+El primer comando solo necesita la biblioteca estándar; el segundo comprueba el manifiesto, que el primero puede señalar
+como divergente y aun así salir con 0. Cuatro carpetas quedan fuera del sello por diseño, además de los dos archivos que guardan su resultado: `docs/paper/`, comprobada por
 su propio [`SHA256SUMS.txt`](docs/paper/SHA256SUMS.txt); `assets/demo/`, cuya grabación muestra el hash de la cadena y
 se hace después del sello; `runs/`, el registro de la ejecución sellada; y `timestamps/`, las marcas de tiempo del
 sello.
 
-Tres comprobaciones no dependen de confiar en el autor. Los archivos del sello del commit `e68396f` tienen marca de
-tiempo en Bitcoin (OpenTimestamps) y de una autoridad RFC 3161 ([`timestamps/`](timestamps/README.md)). En cada push
-a `main`, GitHub Actions firma una atestación de procedencia de la compilación de los archivos del sello
+Tres comprobaciones usan herramientas o servicios ajenos a este proyecto. Los archivos del sello del commit `e68396f` tienen marca de
+tiempo en Bitcoin (OpenTimestamps) y de una autoridad RFC 3161 ([`timestamps/`](timestamps/README.md)). En los pushes
+a `main` que superan las comprobaciones obligatorias, GitHub Actions firma una atestación de procedencia de la compilación de los archivos del sello
 (`gh attestation verify manifest/SHA256SUMS.txt -R ulissesflores/lgbt-indicador-violencia`). La licencia de cada archivo está
 en formato legible por máquina en [`REUSE.toml`](REUSE.toml) y la comprueba `reuse lint` en el mismo workflow.
 
@@ -187,13 +188,12 @@ en formato legible por máquina en [`REUSE.toml`](REUSE.toml) y la comprueba `re
 | `manifest/` | Manifiesto de fuentes (URL, fecha de acceso y, cuando se guardó un archivo, SHA-256), inventario público y las sumas de verificación del sello |
 | `docs/` | Reproducibilidad y ubicación de cada resultado (`reproducibility-and-result-locations.md`), uso de modelos de lenguaje (`language-model-use.md`) y correcciones (`corrections.md`), en inglés y en portugués (`.pt-BR.md`); el artículo (`paper/`) |
 | `assets/` | El arte de este README, dibujado por código a partir de los datos sellados (`brand/make_brand.py`), la marca del laboratorio y la grabación de terminal con sus guiones vhs (`demo/`) |
-| `tests/` | Pruebas que vinculan cada número publicado con el archivo que lo produjo |
-| `scripts/` | Descarga de los microdatos oficiales (con el SHA-256 esperado), el ejecutor de la reproducción y las auditorías |
-| `colab/` | El cuaderno de replicación: todas las comprobaciones anteriores, desde el repositorio, en Google Colab, sin instalar nada |
+| `tests/` | Pruebas que comparan números publicados con los archivos que los contienen |
+| `scripts/` | Descarga de los microdatos oficiales, el ejecutor de la reproducción y las auditorías |
+| `colab/` | El cuaderno de replicación: el sello, `run_all.py` y la comprobación de los números, en Google Colab, sin instalación local |
 | `run_all.py`, `make_provenance.py`, `output/` | Verificación de integridad, recálculo y la cadena SHA-256 |
 
-El manifiesto de fuentes (`manifest/MANIFESTO-FONTES.csv`) y el inventario público (`manifest/INVENTARIO-PUBLICO.md`)
-cuentan 1022 identificadores de 20 registros; el repositorio contiene 182 scripts. El código, los comentarios y las
+El inventario público (`manifest/INVENTARIO-PUBLICO.md`) cuenta 1022 identificadores de 20 registros y 182 scripts. El código, los comentarios y las
 columnas de datos conservan el portugués original del estudio.
 
 ## Autor
@@ -207,7 +207,8 @@ columnas de datos conservan el portugués original del estudio.
 Inteligencia Artificial, American Global Tech University.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6034--7765-a6ce39.svg)](https://orcid.org/0000-0002-6034-7765)
-[![Website](https://img.shields.io/badge/web-ulissesflores.com-black.svg)](https://ulissesflores.com)
+[![Website](https://img.shields.io/badge/web-ulissesflores.com-black.svg)](https://ulissesflores.com) ·
+[Página de este repositorio](https://ulissesflores.com/es/repositorios/lgbt-indicador-violencia)
 [![Lattes](https://img.shields.io/badge/Lattes-6905246706890561-blue.svg)](https://lattes.cnpq.br/6905246706890561)
 
 Cómo se usaron los modelos de lenguaje, y dónde no se usaron, está en
@@ -250,3 +251,7 @@ oficiales que audita y los conteos de la sociedad civil que lee. La lista comple
 - Instituto de Pesquisa Econômica Aplicada & Fórum Brasileiro de Segurança Pública. (2025). *Atlas da Violência 2025*. https://repositorio.ipea.gov.br/handle/11058/17165
 - Fórum Brasileiro de Segurança Pública. (2025). *Anuário Brasileiro de Segurança Pública 2025*. https://forumseguranca.org.br/wp-content/uploads/2025/07/anuario-2025.pdf
 - Benevides, B. G. (2026). *Dossiê: Assassinatos e violências contra travestis e transexuais brasileiras em 2025*. Associação Nacional de Travestis e Transexuais. https://antrabrasil.org/wp-content/uploads/2026/01/dossie-antra-2026.pdf
+
+---
+
+Ediciones anteriores y correcciones: [`docs/corrections.md`](docs/corrections.md).
