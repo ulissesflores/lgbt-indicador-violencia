@@ -26,7 +26,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-es-dark.svg">
-  <img src="assets/brand/findings-es-light.svg" width="100%" alt="Cuatro hallazgos. Encuesta Nacional de Salud de 2019: violencia física en los últimos 12 meses, 14,70% de los adultos LGB+ frente al 3,82% de los heterosexuales, razón ajustada 2,82 (intervalo del 95%, 2,16 a 3,68). Registros de defunción: no dan una tasa de mortalidad LGBT+, porque el certificado de defunción no registra ni la orientación sexual ni la identidad de género. Lista del Grupo Gay da Bahia, muestra de 2019: de los 160 casos sorteados, se encontró la fuente citada de 106, 88 coincidían total o parcialmente, 74 eran una muerte violenta y 50 tenían una víctima LGBT+; no es una tasa ni un total. Denuncias policiales de homofobia o transfobia: 783 en 2022, 1.633 en 2023, 2.567 en 2024 y 3.481 en 2025; la misma serie encaja con una violencia estable, en aumento o en descenso; registros, no incidencia.">
+  <img src="assets/brand/findings-es-light.svg" width="100%" alt="Cuatro hallazgos. Encuesta Nacional de Salud de 2019: violencia física en los últimos 12 meses, 14,70% de los adultos LGB+ frente al 3,82% de los heterosexuales, razón ajustada 2,82 (intervalo del 95%, 2,16 a 3,68). Registros de defunción: no dan una tasa de mortalidad LGBT+, porque el certificado de defunción no registra ni la orientación sexual ni la identidad de género. Lista del Grupo Gay da Bahia, muestra de 2019: de los 160 casos sorteados, se encontró la fuente citada de 106, 88 coincidían total o parcialmente, 74 correspondían a una muerte violenta y 50 tenían una víctima LGBT+; no es una tasa ni un total. Denuncias policiales de homofobia o transfobia: 783 en 2022, 1.633 en 2023, 2.567 en 2024 y 3.481 en 2025; la misma serie encaja con una violencia estable, en aumento o en descenso; registros, no incidencia.">
 </picture>
 
 <picture>
@@ -56,7 +56,7 @@ español saldrá con DOI propio; hasta entonces, el artículo está en inglés y
 | Portugués (Brasil), original | [`docs/paper/paper-final.pdf`](docs/paper/paper-final.pdf) · DOI [10.5281/zenodo.24487045](https://doi.org/10.5281/zenodo.24487045) |
 
 Las ediciones en español y en italiano de la v1.2.0 no forman parte de esta versión y volverán, cada una
-con su propio DOI. Cada edición tiene su propio DOI y
+con su propio DOI. Cada edición actual tiene su DOI y
 figuras con etiquetas en su idioma; el código de las figuras en `figures/` conserva las etiquetas en portugués del
 estudio.
 
@@ -74,7 +74,7 @@ estudio.
    La fuente que la lista cita se recuperó en 106. En 50, diez de ellos por coincidencia parcial, respaldó una muerte
    violenta y una víctima LGBT+. No poder verificar un caso no demuestra que sea inventado.
 4. **Números publicados, convertidos en pruebas.** El verificador compara 5.058 valores listados del artículo con los
-   archivos de este repositorio y nombra 403 que no comprueba. Un hash de cadena SHA-256 sella código, pruebas, datos y
+   archivos de este repositorio y informa, por categoría, de otros 403 que no comprueba. Un hash de cadena SHA-256 sella código, pruebas, datos y
    resultados derivados. Los microdatos oficiales no se redistribuyen: los scripts de la PNS, el SIM, el Sinan y el TSE
    comprueban el SHA-256 esperado de cada descarga, y el del Disque 100 comprueba solo el tamaño.
 
@@ -137,7 +137,7 @@ Los cuatro números principales están dibujados en las tarjetas de la parte sup
 | Las personas LGBT+ mueren más en Brasil | El certificado de defunción no registra ni la orientación sexual ni la identidad de género, por lo que los registros de defunción no dan una tasa nacional | Que mueran en la misma proporción |
 | Las personas LGB+ mueren más fuera de Brasil | En Inglaterra y Gales, quienes se declararon LGB+ en el Censo tuvieron una mortalidad por todas las causas 31% mayor (razón 1,31) | No es homicidio, y no se aplica a Brasil |
 | Las cifras del Grupo Gay da Bahia son inventadas | En 50 de los 160 casos sorteados de 2019, la fuente citada respaldaba una muerte violenta y una víctima LGBT+ (48 por noticias; diez por coincidencia parcial) | Que la lista sea completa |
-| Un gobierno de derecha (o de izquierda) cambia los niveles de homicidio | No se detectó asociación entre un desplazamiento de cinco puntos en la escala ideológica del partido del gobernador y el homicidio general (intervalo del 95%, −12,3% a +12,4%). Exploratorio: tras 67 cambios de partido, la tasa del estado en relación con la de Brasil varió −0,7% (mediana), frente a +4,6% sin cambio; en los 21 sin otro cambio cercano y con tres años completos a cada lado, cayó (−10,2%, frente a +6,7%) | Que el gobierno sea irrelevante |
+| Un gobierno de derecha (o de izquierda) cambia los niveles de homicidio | No se detectó asociación entre un desplazamiento de cinco puntos en la escala ideológica del partido del gobernador y el homicidio general (intervalo del 95%, −12,3% a +12,4%). Exploratorio: tras 67 cambios de partido, la tasa del estado en relación con la de Brasil varió −0,7% (mediana), frente a +4,6% sin cambio; en los 21 sin otro cambio cercano y con ventanas completas (tres años antes; tres desde el año del cambio), la mediana fue −10,2%, frente a +6,7% | Que el gobierno sea irrelevante |
 | Brasil es el país que más personas LGBT+ mata | La búsqueda solo halló comparaciones de muertes notificadas de personas trans, sin cobertura común entre países; de 49 intervenciones en el Parlamento con esta afirmación u otra similar sobre muertes LGBT+, una citó una fuente primaria según la regla literal de codificación | Que Brasil mate poco |
 
 Dónde está cada resultado en el repositorio, archivo por archivo:
@@ -150,7 +150,7 @@ Dónde está cada resultado en el repositorio, archivo por archivo:
 | Los adultos LGB+ declaran más violencia física, sexual y psicológica que los adultos heterosexuales (2019) | Que esta brecha mida discriminación o estilo de vida: los datos no separan una cosa de la otra |
 | Las fuentes públicas examinadas no proporcionaron una tasa nacional de mortalidad LGBT+ | Que las personas LGBT+ sean o no asesinadas con más frecuencia que otras |
 | Las denuncias policiales, las denuncias a la línea telefónica y las notificaciones miden el registro | Que la violencia contra personas LGBT+ haya subido o bajado bajo cualquier gobierno |
-| La tasa de homicidios del estado, en relación con la nacional, cayó tras los 21 cambios de partido del gobernador sin otro cambio cercano y con tres años completos a cada lado (−10,2%, frente a +6,7%); comparación exploratoria | Que esa caída sea efecto del gobierno |
+| En los 21 cambios de partido del gobernador sin otro cambio cercano y con ventanas completas, la variación mediana del homicidio del estado, en relación con el nacional, fue de −10,2%, frente a +6,7% sin cambio (8 subieron, 13 bajaron); comparación exploratoria | Que esa diferencia sea efecto del gobierno |
 | 50 de los 160 casos muestreados de la lista de 2019 (31,3%) fueron respaldados por la fuente que la propia lista cita | Que la lista sea completa, o que sea inventada |
 
 ## Integridad
@@ -190,7 +190,7 @@ en formato legible por máquina en [`REUSE.toml`](REUSE.toml) y la comprueba `re
 | `assets/` | El arte de este README, dibujado por código a partir de los datos sellados (`brand/make_brand.py`), la marca del laboratorio y la grabación de terminal con sus guiones vhs (`demo/`) |
 | `tests/` | Pruebas que comparan números publicados con los archivos que los contienen |
 | `scripts/` | Descarga de los microdatos oficiales, el ejecutor de la reproducción y las auditorías |
-| `colab/` | El cuaderno de replicación: el sello, `run_all.py` y la comprobación de los números, en Google Colab, sin instalar nada |
+| `colab/` | El cuaderno de replicación: el sello, `run_all.py` y la comprobación de los números, en Google Colab, sin instalación local |
 | `run_all.py`, `make_provenance.py`, `output/` | Verificación de integridad, recálculo y la cadena SHA-256 |
 
 El inventario público (`manifest/INVENTARIO-PUBLICO.md`) cuenta 1022 identificadores de 20 registros y 182 scripts. El código, los comentarios y las

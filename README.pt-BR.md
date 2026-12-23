@@ -26,7 +26,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-pt-BR-dark.svg">
-  <img src="assets/brand/findings-pt-BR-light.svg" width="100%" alt="Quatro achados. Pesquisa Nacional de Saúde de 2019: violência física nos últimos 12 meses, 14,70% dos adultos LGB+ contra 3,82% dos heterossexuais, razão ajustada 2,82 (intervalo de 95%, 2,16 a 3,68). Registros de óbito: eles não dão uma taxa de mortalidade LGBT+, porque a declaração de óbito não registra orientação sexual nem identidade de gênero. Lista do Grupo Gay da Bahia, amostra de 2019: dos 160 casos sorteados, 106 tiveram a fonte citada encontrada, 88 corresponderam no todo ou em parte, 74 eram morte violenta e 50 tinham vítima LGBT+; não é taxa nem total. Boletins de ocorrência de homofobia ou transfobia: 783 em 2022, 1.633 em 2023, 2.567 em 2024 e 3.481 em 2025; a mesma série cabe em violência parada, subindo ou caindo; registros, não incidência.">
+  <img src="assets/brand/findings-pt-BR-light.svg" width="100%" alt="Quatro achados. Pesquisa Nacional de Saúde de 2019: violência física nos últimos 12 meses, 14,70% dos adultos LGB+ contra 3,82% dos heterossexuais, razão ajustada 2,82 (intervalo de 95%, 2,16 a 3,68). Registros de óbito: eles não dão uma taxa de mortalidade LGBT+, porque a declaração de óbito não registra orientação sexual nem identidade de gênero. Lista do Grupo Gay da Bahia, amostra de 2019: dos 160 casos sorteados, 106 tiveram a fonte citada encontrada, 88 corresponderam no todo ou em parte, 74 envolviam morte violenta e 50 tinham vítima LGBT+; não é taxa nem total. Boletins de ocorrência de homofobia ou transfobia: 783 em 2022, 1.633 em 2023, 2.567 em 2024 e 3.481 em 2025; a mesma série é compatível com violência estável, em alta ou em queda; registros, não incidência.">
 </picture>
 
 <picture>
@@ -70,7 +70,7 @@ DOI próprio. Leitores de hebraico contam com a edição em inglês.
    fonte que a lista cita foi recuperada em 106. Em 50, dez deles por correspondência parcial, ela sustentou morte
    violenta e vítima LGBT+. Não conseguir verificar um caso não mostra que ele foi inventado.
 4. **Números publicados viram teste.** O verificador compara 5.058 valores listados do artigo com os arquivos deste
-   repositório e nomeia 403 que ele não confere. Um hash de cadeia SHA-256 sela código, testes, dados e resultados
+   repositório e informa, por categoria, outros 403 que ele não confere. Um hash de cadeia SHA-256 sela código, testes, dados e resultados
    derivados. Os microdados oficiais não são redistribuídos: os scripts da PNS, do SIM, do Sinan e do TSE conferem o
    SHA-256 esperado de cada download, e o do Disque 100 confere só o tamanho.
 
@@ -128,11 +128,11 @@ números principais estão desenhados nos cartões do alto desta página.
 |---|---|---|
 | Adultos LGB+ relatam mais violência física que heterossexuais | 14,70% contra 3,82% em 12 meses, razão ajustada 2,82 (intervalo de 95%, 2,16 a 3,68) | O motivo; o artigo analisa o tipo de agressor à parte |
 | Também relatam mais violência sexual e psicológica | Sexual 4,86% contra 0,68%; psicológica 40,03% contra 16,73% | O motivo; pessoas trans não são identificadas |
-| Os boletins de homofobia e transfobia explodiram, logo a violência explodiu | Os boletins foram de 783 (2022) para 3.481 (2025), e a mesma série cabe em violência parada, subindo ou caindo | Que a violência ficou parada |
+| Os boletins de homofobia e transfobia explodiram, logo a violência explodiu | Os boletins foram de 783 (2022) para 3.481 (2025), e a mesma série é compatível com violência estável, em alta ou em queda | Que a violência ficou parada |
 | Pessoas LGBT+ morrem mais no Brasil | A declaração de óbito não tem orientação sexual nem identidade de gênero, e por isso os registros de óbito não dão uma taxa nacional | Que morrem na mesma proporção |
 | Pessoas LGB+ morrem mais fora do Brasil | Na Inglaterra e no País de Gales, quem se declarou LGB+ no Censo teve mortalidade geral 31% maior (razão 1,31) | Não é homicídio, e não vale para o Brasil |
 | Os números do Grupo Gay da Bahia são inventados | Em 50 dos 160 casos sorteados de 2019, a fonte citada sustentava morte violenta e vítima LGBT+ (48 por notícia; dez por correspondência parcial) | Que a lista está completa |
-| Governo de direita (ou de esquerda) muda os homicídios | Não se detectou associação entre um deslocamento de cinco pontos na escala ideológica do partido do governador e o homicídio geral (intervalo de 95%, −12,3% a +12,4%). Exploratório: após 67 trocas de partido, a taxa do estado relativa à do Brasil variou −0,7% (mediana), contra +4,6% sem troca; nas 21 sem outra troca próxima e com três anos completos de cada lado, caiu (−10,2%, contra +6,7%) | Que o governo é irrelevante |
+| Governo de direita (ou de esquerda) muda os homicídios | Não se detectou associação entre um deslocamento de cinco pontos na escala ideológica do partido do governador e o homicídio geral (intervalo de 95%, −12,3% a +12,4%). Exploratório: após 67 trocas de partido, a taxa do estado relativa à do Brasil variou −0,7% (mediana), contra +4,6% sem troca; nas 21 sem outra troca próxima e com janelas completas (três anos antes; três a partir do ano da troca), a mediana foi −10,2%, contra +6,7% | Que o governo é irrelevante |
 | O Brasil é o país que mais mata LGBT+ | A busca só achou comparações de mortes noticiadas de pessoas trans, sem cobertura comum entre países; de 49 falas no Parlamento com essa afirmação ou outra parecida sobre mortes LGBT+, uma citou fonte primária pela regra literal de codificação | Que o Brasil mata pouco |
 
 Onde cada resultado está no repositório, arquivo por arquivo:
@@ -145,7 +145,7 @@ Onde cada resultado está no repositório, arquivo por arquivo:
 | Adultos LGB+ relatam mais violência física, sexual e psicológica que adultos heterossexuais (2019) | Que essa diferença mede discriminação ou estilo de vida: os dados não separam as duas coisas |
 | As fontes públicas examinadas não forneceram uma taxa nacional de mortalidade LGBT+ | Que pessoas LGBT+ são ou não são mortas com mais frequência que as demais |
 | Registros policiais, denúncias telefônicas e notificações medem o registro | Que a violência contra pessoas LGBT+ subiu ou caiu sob qualquer governo |
-| O homicídio do estado, relativo ao nacional, caiu nas 21 trocas de partido do governador sem outra troca próxima e com três anos completos de cada lado (−10,2%, contra +6,7%); comparação exploratória | Que essa queda seja efeito do governo |
+| Nas 21 trocas de partido do governador sem outra troca próxima e com janelas completas, a variação mediana do homicídio do estado, relativo ao nacional, foi de −10,2%, contra +6,7% sem troca (8 subiram, 13 caíram); comparação exploratória | Que essa diferença seja efeito do governo |
 | 50 dos 160 casos amostrados da lista de 2019 (31,3%) foram sustentados pela fonte que a própria lista cita | Que a lista é completa, ou que é inventada |
 
 ## Integridade
@@ -184,7 +184,7 @@ formato legível por máquina em [`REUSE.toml`](REUSE.toml) e é conferida por `
 | `assets/` | A arte deste README, desenhada por código a partir dos dados selados (`brand/make_brand.py`), a marca do laboratório e a gravação de terminal com seus roteiros vhs (`demo/`) |
 | `tests/` | Testes que comparam números publicados com os arquivos que os guardam |
 | `scripts/` | Download dos microdados oficiais, o executor da reprodução e as auditorias |
-| `colab/` | O notebook de replicação: o selo, o `run_all.py` e a conferência dos números, no Google Colab, sem instalar nada |
+| `colab/` | O notebook de replicação: o selo, o `run_all.py` e a conferência dos números, no Google Colab, sem instalação local |
 | `run_all.py`, `make_provenance.py`, `output/` | Verificação de integridade, recálculo e a cadeia SHA-256 |
 
 O inventário público (`manifest/INVENTARIO-PUBLICO.md`) conta 1022 identificadores de 20 registros e 182 scripts. Código, comentários e colunas de dados mantêm o

@@ -154,7 +154,9 @@ TEXTOS = {
             "violent death",
             "LGBT+ victim",
         ),
-        "ggb_rodape": "{n} of {n0} supported by the source ({pct}%). Not a rate. * In full or in part.",
+        "ggb_rodape": (
+            "{n} of {n0} supported by the source ({pct}%). Not a rate. * In full or in part."
+        ),
         "bo_rotulo": "POLICE REPORTS, FBSP YEARBOOK",
         "bo_titulo": "Records of homophobia or transphobia",
         "bo_texto": (
@@ -199,7 +201,9 @@ TEXTOS = {
             "morte violenta",
             "vítima LGBT+",
         ),
-        "ggb_rodape": "{n} de {n0} sustentados pela fonte ({pct}%). Não é taxa. * No todo ou em parte.",
+        "ggb_rodape": (
+            "{n} de {n0} sustentados pela fonte ({pct}%). Não é taxa. * No todo ou em parte."
+        ),
         "bo_rotulo": "BOLETINS DE OCORRÊNCIA, ANUÁRIO DO FBSP",
         "bo_titulo": "Registros de homofobia ou transfobia",
         "bo_texto": (
@@ -222,7 +226,8 @@ TEXTOS = {
             "Lo que los datos públicos permiten afirmar",
             "Mortalidad y violencia contra personas LGBT+ en Brasil",
             "Una auditoría de fuentes e indicadores, 2010–2026",
-            "Prerregistrado en parte · la misma vara de medir para ambos lados · sellado con SHA-256",
+            "Prerregistrado en parte · la misma vara de medir para ambos lados "
+            "· sellado con SHA-256",
         ),
         "pns_rotulo": "ENCUESTA NACIONAL DE SALUD (PNS) 2019",
         "pns_titulo": "Violencia física en los últimos 12 meses",
@@ -245,7 +250,10 @@ TEXTOS = {
             "muerte violenta",
             "víctima LGBT+",
         ),
-        "ggb_rodape": "{n} de {n0} respaldados por la fuente ({pct}%). No es una tasa. * Total o parcialmente.",
+        "ggb_rodape": (
+            "{n} de {n0} respaldados por la fuente ({pct}%). "
+            "No es una tasa. * Total o parcialmente."
+        ),
         "bo_rotulo": "DENUNCIAS POLICIALES, ANUARIO DEL FBSP",
         "bo_titulo": "Registros de homofobia o transfobia",
         "bo_texto": (
@@ -268,7 +276,8 @@ TEXTOS = {
             "Che cosa i dati pubblici consentono di affermare",
             "Mortalità e violenza contro le persone LGBT+ in Brasile",
             "Un audit delle fonti e degli indicatori, 2010–2026",
-            "Preregistrato in parte · lo stesso metro per entrambe le parti · sigillato con SHA-256",
+            "Preregistrato in parte · lo stesso metro per entrambe le parti "
+            "· sigillato con SHA-256",
         ),
         "pns_rotulo": "INDAGINE NAZIONALE SULLA SALUTE (PNS) 2019",
         "pns_titulo": "Violenza fisica negli ultimi 12 mesi",
@@ -291,7 +300,9 @@ TEXTOS = {
             "morte violenta",
             "vittima LGBT+",
         ),
-        "ggb_rodape": "{n} su {n0} sostenuti dalla fonte ({pct}%). Non è un tasso. * Del tutto o in parte.",
+        "ggb_rodape": (
+            "{n} su {n0} sostenuti dalla fonte ({pct}%). Non è un tasso. * Del tutto o in parte."
+        ),
         "bo_rotulo": "DENUNCE ALLA POLIZIA, ANNUARIO FBSP",
         "bo_titulo": "Registrazioni di omofobia o transfobia",
         "bo_texto": (

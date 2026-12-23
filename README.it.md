@@ -26,7 +26,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-it-dark.svg">
-  <img src="assets/brand/findings-it-light.svg" width="100%" alt="Quattro risultati. Indagine nazionale sulla salute del 2019: violenza fisica negli ultimi 12 mesi, 14,70% degli adulti LGB+ contro il 3,82% degli eterosessuali, rapporto aggiustato 2,82 (intervallo al 95%, da 2,16 a 3,68). Registri di morte: non danno un tasso di mortalità LGBT+, perché il certificato di morte non registra né l'orientamento sessuale né l'identità di genere. Lista del Grupo Gay da Bahia, campione del 2019: dei 160 casi campionati, per 106 è stata trovata la fonte citata, 88 corrispondevano del tutto o in parte, 74 erano una morte violenta e 50 avevano una vittima LGBT+; non è un tasso né un totale. Denunce alla polizia di omofobia o transfobia: 783 nel 2022, 1.633 nel 2023, 2.567 nel 2024 e 3.481 nel 2025; la stessa serie è compatibile con una violenza stabile, in aumento o in calo; registrazioni, non incidenza.">
+  <img src="assets/brand/findings-it-light.svg" width="100%" alt="Quattro risultati. Indagine nazionale sulla salute del 2019: violenza fisica negli ultimi 12 mesi, 14,70% degli adulti LGB+ contro il 3,82% degli eterosessuali, rapporto aggiustato 2,82 (intervallo al 95%, da 2,16 a 3,68). Registri di morte: non danno un tasso di mortalità LGBT+, perché il certificato di morte non registra né l'orientamento sessuale né l'identità di genere. Lista del Grupo Gay da Bahia, campione del 2019: dei 160 casi campionati, per 106 è stata trovata la fonte citata, 88 corrispondevano del tutto o in parte, 74 riguardavano una morte violenta e 50 avevano una vittima LGBT+; non è un tasso né un totale. Denunce alla polizia di omofobia o transfobia: 783 nel 2022, 1.633 nel 2023, 2.567 nel 2024 e 3.481 nel 2025; la stessa serie è compatibile con una violenza stabile, in aumento o in calo; registrazioni, non incidenza.">
 </picture>
 
 <picture>
@@ -56,7 +56,7 @@ italiana uscirà con un DOI proprio; fino ad allora, l'articolo è in inglese e 
 | Portoghese (Brasile), originale | [`docs/paper/paper-final.pdf`](docs/paper/paper-final.pdf) · DOI [10.5281/zenodo.24487045](https://doi.org/10.5281/zenodo.24487045) |
 
 Le edizioni spagnola e italiana della v1.2.0 non fanno parte di questa versione e torneranno
-ciascuna con un proprio DOI. Ogni edizione ha un proprio DOI e
+ciascuna con un proprio DOI. Ogni edizione attuale ha il suo DOI e
 figure con etichette nella propria lingua; il codice delle figure in `figures/` mantiene le etichette in portoghese
 dello studio.
 
@@ -74,7 +74,7 @@ dello studio.
    fonte che la lista cita è stata recuperata per 106. In 50, dieci dei quali con corrispondenza parziale, ha sostenuto
    una morte violenta e una vittima LGBT+. Non riuscire a verificare un caso non dimostra che sia inventato.
 4. **Numeri pubblicati come test.** Il verificatore confronta 5.058 valori elencati dell'articolo con i file di questo
-   repository e nomina 403 valori che non controlla. Un hash di catena SHA-256 sigilla codice, test, dati e risultati
+   repository e riporta, per categoria, altri 403 valori che non controlla. Un hash di catena SHA-256 sigilla codice, test, dati e risultati
    derivati. I microdati ufficiali non vengono ridistribuiti: gli script di PNS, SIM, Sinan e TSE controllano lo SHA-256
    atteso di ogni download, e quello del Disque 100 controlla solo la dimensione.
 
@@ -136,7 +136,7 @@ quattro numeri principali sono disegnati nelle schede in cima a questa pagina.
 | Le persone LGBT+ muoiono di più in Brasile | Il certificato di morte non registra né l'orientamento sessuale né l'identità di genere, quindi i registri di morte non danno un tasso nazionale | Che muoiano nella stessa proporzione |
 | Le persone LGB+ muoiono di più fuori dal Brasile | In Inghilterra e Galles, chi si è dichiarato LGB+ nel Censimento ha avuto una mortalità per tutte le cause superiore del 31% (rapporto 1,31) | Non è omicidio, e non vale per il Brasile |
 | Le cifre del Grupo Gay da Bahia sono inventate | In 50 dei 160 casi campionati a caso del 2019, la fonte citata sosteneva una morte violenta e una vittima LGBT+ (48 da notizie; dieci con corrispondenza parziale) | Che la lista sia completa |
-| Un governo di destra (o di sinistra) cambia i livelli di omicidio | Non è stata rilevata un'associazione tra uno spostamento di cinque punti nella scala ideologica del partito del governatore e l'omicidio complessivo (intervallo al 95%, da −12,3% a +12,4%). Esplorativo: dopo 67 cambi di partito, il tasso dello stato in rapporto a quello del Brasile è variato del −0,7% (mediana), contro il +4,6% senza cambio; nei 21 senza un altro cambio vicino e con tre anni completi per lato, è diminuito (−10,2%, contro +6,7%) | Che il governo sia irrilevante |
+| Un governo di destra (o di sinistra) cambia i livelli di omicidio | Non è stata rilevata un'associazione tra uno spostamento di cinque punti nella scala ideologica del partito del governatore e l'omicidio complessivo (intervallo al 95%, da −12,3% a +12,4%). Esplorativo: dopo 67 cambi di partito, il tasso dello stato in rapporto a quello del Brasile è variato del −0,7% (mediana), contro il +4,6% senza cambio; nei 21 senza un altro cambio vicino e con finestre complete (tre anni prima; tre a partire dall'anno del cambio), la mediana è stata −10,2%, contro +6,7% | Che il governo sia irrilevante |
 | Il Brasile è il paese che uccide più persone LGBT+ | La ricerca ha trovato solo confronti di morti segnalate di persone trans, senza una copertura comune tra i paesi; di 49 interventi in Parlamento con questa affermazione o una simile sulle morti LGBT+, uno ha citato una fonte primaria secondo la regola letterale di codifica | Che il Brasile uccida poco |
 
 Dove si trova ciascun risultato nel repository, file per file:
@@ -149,7 +149,7 @@ Dove si trova ciascun risultato nel repository, file per file:
 | Gli adulti LGB+ dichiarano più violenza fisica, sessuale e psicologica degli adulti eterosessuali (2019) | Che questo divario misuri discriminazione o stile di vita: i dati non distinguono le due cose |
 | Le fonti pubbliche esaminate non hanno fornito un tasso nazionale di mortalità LGBT+ | Che le persone LGBT+ vengano o non vengano uccise più spesso di altre |
 | Denunce alla polizia, segnalazioni alla linea telefonica e notifiche misurano la registrazione | Che la violenza contro le persone LGBT+ sia aumentata o diminuita sotto un qualsiasi governo |
-| Il tasso di omicidi dello stato, in rapporto a quello nazionale, è diminuito dopo i 21 cambi di partito del governatore senza un altro cambio vicino e con tre anni completi per lato (−10,2%, contro +6,7%); confronto esplorativo | Che questo calo sia un effetto del governo |
+| Nei 21 cambi di partito del governatore senza un altro cambio vicino e con finestre complete, la variazione mediana degli omicidi dello stato, in rapporto a quelli nazionali, è stata del −10,2%, contro +6,7% senza cambio (8 in aumento, 13 in calo); confronto esplorativo | Che questa differenza sia un effetto del governo |
 | 50 dei 160 casi campionati dalla lista del 2019 (31,3%) sono stati sostenuti dalla fonte che la lista stessa cita | Che la lista sia completa, o che sia inventata |
 
 ## Integrità
@@ -189,7 +189,7 @@ formato leggibile da macchina in [`REUSE.toml`](REUSE.toml) ed è verificata da 
 | `assets/` | L'arte di questo README, disegnata da codice a partire dai dati sigillati (`brand/make_brand.py`), il marchio del laboratorio e la registrazione del terminale con i suoi script vhs (`demo/`) |
 | `tests/` | Test che confrontano numeri pubblicati con i file che li contengono |
 | `scripts/` | Download dei microdati ufficiali, l'esecutore della riproduzione e gli audit |
-| `colab/` | Il notebook di replica: il sigillo, `run_all.py` e la verifica dei numeri, in Google Colab, senza installare nulla |
+| `colab/` | Il notebook di replica: il sigillo, `run_all.py` e la verifica dei numeri, in Google Colab, senza installazione locale |
 | `run_all.py`, `make_provenance.py`, `output/` | Verifica di integrità, ricalcolo e la catena SHA-256 |
 
 L'inventario pubblico (`manifest/INVENTARIO-PUBLICO.md`) conta 1022 identificatori provenienti da 20 registri e 182 script. Codice, commenti e colonne dei

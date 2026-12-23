@@ -7,11 +7,12 @@
 
 A blind review of the five READMEs against the files found sentences wider than their evidence:
 
-- "Every published number as a test": `verify_paper_numbers.py` compares 5,058 of the 5,461 listed values and names the
-  other 403 with a reason, without checking them.
+- "Every published number as a test": `verify_paper_numbers.py` compares 5,058 of the 5,461 listed values and
+  reports the other 403 by category, without checking them.
 - "Confirmed by the cited source" did not say that 10 of the 50 cases rest on a partial match.
 - "No public record allows a national rate" and "the one survey that measures the gap" go beyond the sources examined.
-- "The 21 changes with no other change nearby" left out the second condition, three full years on each side.
+- "The 21 changes with no other change nearby" left out the second condition, complete windows (three
+  years before; three from the year of the change), and "fell" stood for a median: 8 rose and 13 fell.
 - "1 of 49 speeches using this phrase" counts statements of three kinds: ranking, frequency and record.
 - The interval from −12.3% to +12.4% is for a five-point shift in a party ideology score, not for any change of party.
 - `make_provenance.py --verify` printed that `manifest/SHA256SUMS.txt` diverged and still exited with 0.
