@@ -1,5 +1,5 @@
 {
- "chain_hash": "b1678c7386645c51b65eb6fa77b9c9d820d66099532b26548cc63f41aac9018c",
+ "chain_hash": "7c2993c3323b79a938d0ef3ecbcd298382afc4f48522936a7a2647b351a09194",
  "n_arquivos": 789,
  "arquivos": [
   {
@@ -96,23 +96,23 @@
   },
   {
    "arquivo": "README.es.md",
-   "sha256": "4594105e71d03dcb1cd08e840919701afb99883eb85f7844b93d484b2c4f77f7"
+   "sha256": "7bf278d7e93cb5f43490becfa25404b8b628f3887d13443b179be1fa79ae4232"
   },
   {
    "arquivo": "README.he.md",
-   "sha256": "25618349f361c73d304c67e07893e0f83b7602d308e9d8d573ed4b18a13f5050"
+   "sha256": "af0b8229bb7c2dc04d42c87c842e12e99da727486e18bafe83da9bb1a2285918"
   },
   {
    "arquivo": "README.it.md",
-   "sha256": "fe2fc3e8939cd120bc08143dd5cfbc52bd06a2e5972e63c98ec66d5fb6674353"
+   "sha256": "183f21f5fc065780b6e000e1feab10bafd1498684a76d1143bfa2377a7cbc483"
   },
   {
    "arquivo": "README.md",
-   "sha256": "b6effbd00eb027b50b366116bdf1adba5c75a9567ae8c1d0d6be68f6f6a87a4d"
+   "sha256": "decfbbbcf31e808999708a58a58ab651d1855d1cc78ad30e49022e6c950b434d"
   },
   {
    "arquivo": "README.pt-BR.md",
-   "sha256": "dadbbc4c76ddd0765c6dc5cd60f827b01a84f0d9535e02245c66dc2e867306f2"
+   "sha256": "2b093bfe462bd96669d6b6222029a2b9f0f467031327a531bb7c8b936b1bbfe5"
   },
   {
    "arquivo": "REPRODUCIBILITY.md",
@@ -1396,11 +1396,11 @@
   },
   {
    "arquivo": "assets/brand/findings-en-dark.svg",
-   "sha256": "f17da605309ee60aecca9e9a89342fbcb94b8a1b0ff8d4540a65f4e7b2e6b0bc"
+   "sha256": "3075a3d40fbf1f5422256c4e217d05b0cae264a991f9d7fcf7ab19de65998447"
   },
   {
    "arquivo": "assets/brand/findings-en-light.svg",
-   "sha256": "6aad3d0de1c23e4ce3aefbd27730db5b5c933b4c51476a2eb64b5d7b549f81e8"
+   "sha256": "0d476474f16153d303f7203babc55f7aa51acc676042d5bff9040cce25af175e"
   },
   {
    "arquivo": "assets/brand/findings-es-dark.svg",
@@ -1448,7 +1448,7 @@
   },
   {
    "arquivo": "assets/brand/make_brand.py",
-   "sha256": "7e900ee30d704dc8d93d2c5d9fa927deb71e0a44cd4af32a61dcda77d706e7df"
+   "sha256": "0e1b8b53f87d0e57aff1fff25fc76e945ac1f935954196cb42631cfa6b77209e"
   },
   {
    "arquivo": "assets/brand/results-en-dark.svg",
@@ -2936,7 +2936,7 @@
   },
   {
    "arquivo": "manifest/SHA256SUMS.txt",
-   "sha256": "bd94fb5358e72445b6fc206fae62234d4f99e0d9512be342d77ed2e97d3bb22f"
+   "sha256": "4bed6f1ff0d7df9e850613bacee88444e0b924f04382db13c06c5f849588a949"
   },
   {
    "arquivo": "paper_numbers.json",

@@ -26,7 +26,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-en-dark.svg">
-  <img src="assets/brand/findings-en-light.svg" width="100%" alt="Four findings. 2019 National Health Survey: physical violence in the past 12 months, 14.70% of LGB+ adults against 3.82% of heterosexual adults, adjusted ratio 2.82 (95% interval 2.16 to 3.68). Death records: they give no LGBT+ mortality rate, because death certificates record neither sexual orientation nor gender identity. Grupo Gay da Bahia list, 2019 sample: of 160 sampled cases, the cited source was found for 106, 88 matched it fully or partially; the sources supported 74 violent deaths, 50 of them with an identified LGBT+ victim; not a rate, not a total. Police reports classified as racism by homophobia or transphobia: 783 in 2022, 1,633 in 2023, 2,567 in 2024 and 3,481 in 2025; the same series fits violence that is flat, rising or falling; records, not incidence.">
+  <img src="assets/brand/findings-en-light.svg" width="100%" alt="Four findings. 2019 National Health Survey: physical violence in the past 12 months, 14.70% of LGB+ adults against 3.82% of heterosexual adults, adjusted ratio 2.82 (95% interval 2.16 to 3.68). Death records: they give no LGBT+ mortality rate, because death certificates record neither sexual orientation nor gender identity. Grupo Gay da Bahia list, 2019 sample: of 160 sampled cases, the cited source was found for 106, and 88 matched it fully or partially; the sources supported 74 violent deaths, 50 of them with an identified LGBT+ victim; not a rate, not a total. Police reports classified as racism motivated by homophobia or transphobia: 783 in 2022, 1,633 in 2023, 2,567 in 2024 and 3,481 in 2025; the same series fits violence that is flat, rising or falling; records, not incidence.">
 </picture>
 
 <picture>
@@ -144,7 +144,7 @@ Where each result lives in the repository, file by file:
 | LGB+ adults report more physical, sexual and psychological violence than heterosexual adults (2019) | That this gap measures discrimination or lifestyle: the data do not separate the two |
 | The public sources examined did not yield a national LGBT+ mortality rate | That LGBT+ people are or are not killed more often than others |
 | Police reports, hotline complaints and notifications measure recording | That violence against LGBT+ people rose or fell under any government |
-| Across the 21 changes of governor's party with no other change nearby and complete windows, the median change in state homicide relative to Brazil's was −10.2%, against +6.7% in a resampled reference of states without a change (8 rose, 13 fell); exploratory comparison | That this difference is an effect of government |
+| Across the 21 changes of governor's party with no other change nearby and complete windows, the median change in the state homicide rate relative to Brazil's was −10.2% (8 rose, 13 fell), against +6.7% in a resampled reference of states without a change; exploratory comparison | That this difference is an effect of government |
 | 50 of the 160 sampled 2019 list cases (31.3%) were supported by the source the list itself cites | That the list is complete, or that it is invented |
 
 ## Integrity

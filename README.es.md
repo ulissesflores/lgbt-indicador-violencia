@@ -150,7 +150,7 @@ Dónde está cada resultado en el repositorio, archivo por archivo:
 | Los adultos LGB+ declaran más violencia física, sexual y psicológica que los adultos heterosexuales (2019) | Que esta brecha mida discriminación o estilo de vida: los datos no separan una cosa de la otra |
 | Las fuentes públicas examinadas no proporcionaron una tasa nacional de mortalidad LGBT+ | Que las personas LGBT+ sean o no asesinadas con más frecuencia que otras |
 | Las denuncias policiales, las denuncias a la línea telefónica y las notificaciones miden el registro | Que la violencia contra personas LGBT+ haya subido o bajado bajo cualquier gobierno |
-| En los 21 cambios de partido del gobernador sin otro cambio cercano y con ventanas completas, la variación mediana de la tasa estatal de homicidios en relación con la nacional fue de −10,2%, frente a +6,7% en una referencia remuestreada de estados sin cambio (8 subieron, 13 bajaron); comparación exploratoria | Que esa diferencia sea efecto del gobierno |
+| En los 21 cambios de partido del gobernador sin otro cambio cercano y con ventanas completas, la variación mediana de la tasa estatal de homicidios en relación con la nacional fue de −10,2% (8 subieron, 13 bajaron), frente a +6,7% en una referencia remuestreada de estados sin cambio; comparación exploratoria | Que esa diferencia sea efecto del gobierno |
 | 50 de los 160 casos muestreados de la lista de 2019 (31,3%) fueron respaldados por la fuente que la propia lista cita | Que la lista sea completa, o que sea inventada |
 
 ## Integridad

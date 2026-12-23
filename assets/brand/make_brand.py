@@ -158,7 +158,7 @@ TEXTOS = {
             "{n} of {n0} supported by the source ({pct}%). Not a rate. * In full or in part."
         ),
         "bo_rotulo": "POLICE REPORTS, FBSP YEARBOOK",
-        "bo_titulo": "Racism by homophobia or transphobia",
+        "bo_titulo": "Racism motivated by homophobia or transphobia",
         "bo_texto": (
             "The same series fits with the",
             "same error if violence was",
